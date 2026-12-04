@@ -1,0 +1,220 @@
+# Sentences written for the app (kind "practical"): everyday written Catalan (central, IEC standard)
+# that literature, Tatoeba and news don't cover. <register> TAB <sentence with the [blank]> TAB <English>.
+# The card id is a hash of the sentence, so editing a sentence makes it a new card.
+Notice	Per obres, l'oficina romandrà [tancada] del 3 al 7 de juny.	Because of building work, the office will be closed from 3 to 7 June.
+Notice	Si us plau, tanqueu la porta en sortir perquè no s'[escapi] el gat.	Please close the door when you leave so the cat doesn't get out.
+Notice	Prohibit [aparcar] davant de la porta. Gual permanent.	No parking in front of the gate. Access needed at all times.
+Notice	L'ascensor no [funcionarà] dimarts de 9 a 12 h.	The lift will not be working on Tuesday from 9 to 12.
+Notice	Les escombraries s'han de baixar als contenidors a partir de les vuit del [vespre].	Rubbish should be taken down to the bins after eight in the evening.
+Notice	Demà al matí es tallarà l'[aigua] per reparar una canonada.	The water will be cut off tomorrow morning to repair a pipe.
+Notice	No s'admeten [devolucions] d'articles rebaixats.	Sale items cannot be returned.
+Notice	Lavabos d'ús exclusiu per als [clients].	Toilets for customers only.
+Notice	Obert de dilluns a dissabte de 9 a 20 h. Diumenges [tancat].	Open Monday to Saturday, 9:00 to 20:00. Closed on Sundays.
+Notice	Si us plau, [espereu] el vostre torn.	Please wait your turn.
+Notice	Atenció: terra [moll].	Caution: wet floor.
+Notice	No es pot [fumar] en tot el recinte.	Smoking is not allowed anywhere on the premises.
+Notice	Si us plau, no [molesteu].	Please do not disturb.
+Notice	S'ha [perdut] un gos petit de color marró. Respon al nom de Toby.	Lost: small brown dog. Answers to the name of Toby.
+Notice	Aquesta porta ha de quedar sempre [lliure]. Sortida d'emergència.	This door must be kept clear at all times. Emergency exit.
+Email	Us adjunto el [pressupost] que em vau demanar la setmana passada.	Please find attached the quote you asked me for last week.
+Email	Disculpeu el [retard] en la resposta.	Sorry for the delay in replying.
+Email	Resto a l'[espera] de les vostres notícies. Salutacions cordials.	I look forward to hearing from you. Kind regards.
+Email	Podríem [canviar] la reunió a dijous a la tarda?	Could we move the meeting to Thursday afternoon?
+Email	Malauradament, no podré [assistir] a la reunió de demà.	Unfortunately, I won't be able to attend tomorrow's meeting.
+Email	Resto a la vostra [disposició] per a qualsevol aclariment.	I'm at your disposal for any clarification.
+Email	Soc de [vacances] fins al dia 15 i respondré quan torni.	I'm on holiday until the 15th and will reply when I'm back.
+Email	Em podries enviar el full de càlcul [actualitzat] abans de divendres?	Could you send me the updated spreadsheet before Friday?
+Email	Us escric per fer el [seguiment] de la meva sol·licitud del 2 de març.	I'm writing to follow up on my request of 2 March.
+Email	Gràcies per [endavant] per la teva ajuda.	Thanks in advance for your help.
+Email	Poso en [còpia] la responsable del projecte.	I'm copying in the project manager.
+Email	Et reenvio el correu de la Marta per si t'[interessa].	I'm forwarding you Marta's email in case it's of interest.
+Email	Benvolguda senyora, li escric en [relació] amb la factura del mes de maig.	Dear Madam, I am writing to you regarding the invoice for May.
+Text message	Arribo en cinc minuts, [guarda'm] un lloc!	I'll be there in five minutes, save me a seat!
+Text message	Perdona, m'he quedat sense [bateria]. Et truco després.	Sorry, my phone died. I'll call you later.
+Text message	Quedem a les vuit a la porta del [cinema]?	Shall we meet at eight outside the cinema?
+Text message	No m'esperis per sopar, arribaré [tard].	Don't wait for me for dinner, I'll be late.
+Text message	Pots comprar pa de [camí] cap a casa?	Can you buy some bread on your way home?
+Text message	Per molts [anys]! Que passis un dia fantàstic.	Happy birthday! Have a fantastic day.
+Text message	Ja he [arribat]. T'espero a la cafeteria de l'estació.	I've arrived. I'll wait for you in the station café.
+Text message	M'he [descuidat] el paraigua a casa teva.	I've left my umbrella at your place.
+Text message	Et va [bé] dissabte al matí?	Does Saturday morning suit you?
+Text message	Hi ha molt de trànsit, trigaré una mica més del [previst].	There's a lot of traffic, I'll be a bit later than planned.
+Text message	Has vist les meves [claus]? No les trobo enlloc.	Have you seen my keys? I can't find them anywhere.
+Text message	Gràcies pel sopar d'ahir, ens ho vam passar [genial]!	Thanks for dinner yesterday, we had a great time!
+Text message	Ja soc a [baix], obre'm quan puguis.	I'm downstairs, let me in when you can.
+Recipe	Pela les patates i talla-les a rodanxes [fines].	Peel the potatoes and cut them into thin slices.
+Recipe	Escalfa el [forn] a 180 graus.	Preheat the oven to 180 degrees.
+Recipe	Bat els ous amb un [pessic] de sal.	Beat the eggs with a pinch of salt.
+Recipe	Deixa que la salsa [bulli] a foc lent durant vint minuts.	Let the sauce simmer for twenty minutes.
+Recipe	Afegeix l'arròs i [remena] bé perquè no s'enganxi.	Add the rice and stir well so it doesn't stick.
+Recipe	Sofregeix la ceba en una paella amb un raig d'[oli].	Fry the onion gently in a frying pan with a dash of oil.
+Recipe	Escorre la pasta i [reserva] una mica de l'aigua de cocció.	Drain the pasta and keep back a little of the cooking water.
+Recipe	Deixa [refredar] el pastís abans de desemmotllar-lo.	Let the cake cool before turning it out of the tin.
+Recipe	Salpebra la carn al teu [gust].	Season the meat with salt and pepper to taste.
+Recipe	Posa els cigrons en [remull] la nit abans.	Put the chickpeas to soak the night before.
+Recipe	Serveix la sopa ben [calenta], amb una mica de julivert picat.	Serve the soup piping hot, with a little chopped parsley.
+Recipe	Unta el pa amb tomàquet i tira-hi un raig d'oli i una mica de [sal].	Rub the bread with tomato and add a dash of oil and a little salt.
+Instructions	Llegiu [atentament] les instruccions abans d'utilitzar l'aparell.	Read the instructions carefully before using the appliance.
+Instructions	Per engegar el dispositiu, mantingueu [premut] el botó durant tres segons.	To switch the device on, hold the button down for three seconds.
+Instructions	Desendolleu l'aparell abans de [netejar-lo].	Unplug the appliance before cleaning it.
+Instructions	Introduïu la targeta i [marqueu] el número secret.	Insert your card and enter your PIN.
+Instructions	Rentar a mà o a la rentadora en [fred]. No assecar a màquina.	Hand wash or machine wash cold. Do not tumble dry.
+Instructions	Conserveu el [tiquet] de compra: el necessitareu per a la garantia.	Keep your receipt: you'll need it for the guarantee.
+Instructions	Si el llum vermell fa [pampallugues], canvieu les piles.	If the red light flashes, change the batteries.
+Instructions	Agiteu-ho abans de fer-ne [ús].	Shake before use.
+Instructions	Manteniu-lo fora de l'[abast] dels infants.	Keep out of the reach of children.
+Instructions	Seleccioneu l'idioma i premeu "[Accepta]".	Select the language and press "OK".
+Instructions	No [exposeu] el producte a temperatures superiors a 40 graus.	Do not expose the product to temperatures above 40 degrees.
+Workplace	La reunió d'equip s'ha [ajornat] fins a nou avís.	The team meeting has been postponed until further notice.
+Workplace	Pots fer una [ullada] a aquest informe abans que l'enviï?	Can you have a look at this report before I send it?
+Workplace	Hem d'entregar el projecte abans de final de [mes].	We have to deliver the project before the end of the month.
+Workplace	Avui treballo des de [casa], però estaré connectat tot el matí.	I'm working from home today, but I'll be online all morning.
+Workplace	El termini per presentar les sol·licituds [acaba] divendres.	The deadline for applications is Friday.
+Workplace	M'han [ascendit] a cap de departament.	I've been promoted to head of department.
+Workplace	La nòmina s'ingressa l'últim dia [laborable] de cada mes.	Pay goes in on the last working day of each month.
+Workplace	Recordeu que cal [fitxar] en entrar i en sortir.	Remember you have to clock in and out.
+Workplace	Busquem una persona amb experiència en [atenció] al client.	We're looking for someone with customer service experience.
+Workplace	Ha demanat una [excedència] d'un any per tenir cura del seu pare.	She has asked for a year's leave of absence to look after her father.
+Advert	Aprofita les nostres [ofertes] d'estiu! Fins a un 50 % de descompte.	Make the most of our summer offers! Up to 50% off.
+Advert	Es [lloga] pis de dues habitacions al centre. Molt lluminós.	Two-bedroom flat to let in the town centre. Very bright.
+Advert	Es busca cambrer amb [experiència] per als caps de setmana.	Experienced waiter wanted for weekends.
+Advert	Enviament [gratuït] en comandes de més de 30 euros.	Free delivery on orders over 30 euros.
+Advert	Classes particulars de matemàtiques. Preus [econòmics].	Private maths lessons. Affordable prices.
+Advert	Venc bicicleta de muntanya en bon [estat]. Poc ús.	Mountain bike for sale, in good condition. Hardly used.
+Advert	Demana ja la teva targeta i [gaudeix] d'avantatges exclusius.	Get your card now and enjoy exclusive benefits.
+Advert	Emporta-te'n dos i paga'n només [un].	Buy two, pay for one.
+Advert	Places [limitades]. Reserva com més aviat millor.	Places are limited. Book as soon as possible.
+Travel guide	El nucli [antic] es pot recórrer fàcilment a peu en un matí.	You can easily walk round the old town in a morning.
+Travel guide	La millor època per visitar la comarca és la [primavera].	The best time to visit the area is spring.
+Travel guide	Des del mirador es [veu] tota la badia.	From the viewpoint you can see the whole bay.
+Travel guide	Molts museus són gratuïts el diumenge a la [tarda].	Many museums are free on Sunday afternoons.
+Travel guide	Convé reservar taula, sobretot en temporada [alta].	It's best to book a table, especially in high season.
+Travel guide	El mercat se [celebra] cada dijous a la plaça Major.	The market is held every Thursday in the main square.
+Travel guide	La catedral, d'estil gòtic, es va [acabar] al segle XV.	The Gothic cathedral was completed in the fifteenth century.
+Travel guide	No marxis sense [tastar] el plat típic de la zona.	Don't leave without trying the local dish.
+Travel guide	El camí de ronda [ressegueix] la costa entre cales i pinedes.	The coastal path follows the shore between coves and pine woods.
+Review	El menjar era [boníssim], però el servei va ser una mica lent.	The food was delicious, but the service was rather slow.
+Review	L'hotel està molt ben [situat], a tocar de la platja.	The hotel is very well located, right by the beach.
+Review	No el recomano: l'habitació era [bruta] i sorollosa.	I don't recommend it: the room was dirty and noisy.
+Review	Bona relació [qualitat]-preu. Hi tornarem segur.	Good value for money. We'll definitely be back.
+Review	El llibre comença bé, però el final em va [decebre].	The book starts well, but the ending disappointed me.
+Review	La bateria [dura] tot el dia, fins i tot amb un ús intensiu.	The battery lasts all day, even with heavy use.
+Review	El personal va ser molt [amable] i ens va ajudar en tot.	The staff were very friendly and helped us with everything.
+Review	La pel·lícula és massa [llarga], tot i que els actors estan molt bé.	The film is too long, though the actors are very good.
+Official letter	Li [comuniquem] que la seva sol·licitud ha estat acceptada.	We are pleased to inform you that your application has been accepted.
+Official letter	Haurà de presentar l'original i una [fotocòpia] del DNI.	You will need to bring the original and a photocopy of your ID card.
+Official letter	El termini per presentar [al·legacions] és de deu dies hàbils.	You have ten working days to submit objections.
+Official letter	La seva cita ha quedat [confirmada] per al dia 12 a les 10.30 h.	Your appointment has been confirmed for the 12th at 10:30.
+Official letter	Li recordem que el [pagament] s'ha d'efectuar abans del 30 d'abril.	We would remind you that payment must be made before 30 April.
+Official letter	Si no rebem cap [resposta], s'arxivarà l'expedient.	If no reply is received, the file will be closed.
+Official letter	Ompliu l'imprès amb lletra [clara] i en majúscules.	Fill in the form clearly in capital letters.
+Official letter	Adjunt li trametem el [certificat] que va sol·licitar.	Please find enclosed the certificate you requested.
+School notice	Dilluns no hi ha [classe] perquè és festiu.	There's no school on Monday because it's a public holiday.
+School notice	Els alumnes han de portar l'[autorització] signada abans de divendres.	Pupils must bring the signed permission slip before Friday.
+School notice	La reunió de [famílies] serà dimarts a les 17 h a la sala d'actes.	The parents' meeting will be on Tuesday at 17:00 in the main hall.
+School notice	Recordem que el menjador [tanca] a les tres.	Please remember that the dining hall closes at three.
+School notice	La sortida al museu [costa] dotze euros per alumne.	The museum trip costs twelve euros per pupil.
+School notice	Les notes del trimestre es [lliuraran] el 20 de desembre.	The term's reports will be handed out on 20 December.
+School notice	Es prega [puntualitat] a l'hora de recollir els infants.	Please be on time when collecting the children.
+Opinion	No n'hi ha prou amb prometre canvis: cal [complir-los].	It's not enough to promise changes: you have to deliver on them.
+Opinion	El preu de l'habitatge s'ha tornat [inassequible] per als joves.	Housing has become unaffordable for young people.
+Opinion	Al meu [parer], el problema no és la manca de diners, sinó de voluntat.	In my view, the problem isn't a lack of money but a lack of will.
+Opinion	Les ciutats haurien de pensar més en els vianants que en els [cotxes].	Cities should think more about pedestrians than about cars.
+Opinion	És [lògic] que els veïns estiguin preocupats.	It's understandable that residents are worried.
+Opinion	Ningú no [dubta] que el turisme porta diners, però també porta problemes.	No one doubts that tourism brings money, but it brings problems too.
+Opinion	Llegir continua sent la millor [manera] d'aprendre a escriure.	Reading is still the best way to learn to write.
+Opinion	Una llengua viu mentre hi ha gent que la [parla].	A language lives as long as there are people who speak it.
+Medicine leaflet	Prendre un comprimit cada vuit [hores], preferentment amb menjar.	Take one tablet every eight hours, preferably with food.
+Medicine leaflet	No [superi] la dosi recomanada.	Do not exceed the recommended dose.
+Medicine leaflet	Pot produir [somnolència]. No conduïu després de prendre'l.	May cause drowsiness. Do not drive after taking it.
+Medicine leaflet	Consulteu el [metge] si els símptomes persisteixen més de tres dies.	Consult your doctor if symptoms last more than three days.
+Medicine leaflet	No l'utilitzeu durant l'[embaràs] sense consultar el metge.	Do not use during pregnancy without consulting a doctor.
+Medicine leaflet	Conservar en un lloc fresc i [sec].	Store in a cool, dry place.
+Medicine leaflet	Si oblideu una [dosi], preneu-la tan aviat com us en recordeu.	If you forget a dose, take it as soon as you remember.
+Announcement	El tren amb destinació a Girona [sortirà] per la via 4.	The train to Girona will depart from platform 4.
+Announcement	Preguem als viatgers que no deixin l'[equipatge] desatès.	Passengers are asked not to leave their luggage unattended.
+Announcement	Benvolguts clients, us informem que la botiga [tancarà] d'aquí a quinze minuts.	Dear customers, the shop will close in fifteen minutes.
+Announcement	El vol VY1021 té un [retard] de quaranta minuts.	Flight VY1021 is delayed by forty minutes.
+Announcement	Es prega als assistents que [apaguin] els telèfons mòbils.	The audience is asked to switch off their mobile phones.
+Announcement	Propera [parada]: Passeig de Gràcia.	Next stop: Passeig de Gràcia.
+Announcement	Ens plau [anunciar] el naixement de la nostra filla Laia.	We are delighted to announce the birth of our daughter Laia.
+Announcement	Amb motiu de la festa major, els carrers del centre estaran [tallats] al trànsit.	Because of the town festival, the streets in the centre will be closed to traffic.
+Weather	S'esperen [pluges] intenses al Pirineu durant el cap de setmana.	Heavy rain is expected in the Pyrenees over the weekend.
+Weather	Les temperatures [baixaran] fins a cinc graus a l'interior.	Temperatures will drop by up to five degrees inland.
+Weather	Demà el cel estarà [serè] a gairebé tot el país.	Tomorrow skies will be clear across almost the whole country.
+Weather	S'ha activat l'alerta per [vent] fort al litoral.	A warning for strong wind has been issued for the coast.
+Weather	Es podrien formar bancs de [boira] a primera hora del matí.	Fog patches could form early in the morning.
+Weather	La calor continuarà [apretant] fins dijous.	The heat will keep up until Thursday.
+Weather	A les comarques de muntanya podria [nevar] per sobre dels mil metres.	In the mountain areas it could snow above a thousand metres.
+Transport	La targeta mensual és vàlida al metro, a l'autobús i a [Rodalies].	The monthly pass is valid on the metro, buses and commuter trains.
+Transport	Per obres, la línia 3 no [circularà] entre Liceu i Paral·lel aquest cap de setmana.	Because of works, line 3 will not run between Liceu and Paral·lel this weekend.
+Transport	Valideu el bitllet abans de [pujar] al tren.	Validate your ticket before boarding the train.
+Transport	Els autobusos nocturns surten cada mitja [hora] des de la plaça de Catalunya.	Night buses leave every half hour from Plaça de Catalunya.
+Transport	Cediu el [seient] a les persones grans.	Give up your seat to elderly people.
+Transport	En hora [punta], els trens passen cada tres minuts.	At rush hour, trains run every three minutes.
+Shopping	Té aquesta camisa en una talla més [gran]?	Do you have this shirt in a bigger size?
+Shopping	Puc [pagar] amb targeta?	Can I pay by card?
+Shopping	Si no li va bé, pot [canviar-ho] en un termini de trenta dies.	If it doesn't fit, you can exchange it within thirty days.
+Shopping	M'ho pot [embolicar] per a regal, si us plau?	Could you gift-wrap it for me, please?
+Shopping	Els emprovadors són al [fons] a la dreta.	The fitting rooms are at the back on the right.
+Shopping	Aquesta setmana l'oli d'oliva està d'[oferta].	Olive oil is on special offer this week.
+Shopping	Em posa mig quilo de [tomàquets], si us plau?	Could I have half a kilo of tomatoes, please?
+Restaurant	Ens porta el [compte], si us plau?	Could you bring us the bill, please?
+Restaurant	El menú del dia inclou primer, segon, postres i [beguda].	The set lunch includes a starter, a main course, dessert and a drink.
+Restaurant	Teniu alguna opció sense [gluten]?	Do you have any gluten-free options?
+Restaurant	Voldria [reservar] una taula per a quatre dissabte al vespre.	I'd like to book a table for four on Saturday evening.
+Restaurant	La carn, com la vol? Poc feta o al [punt]?	How would you like the meat? Rare or medium?
+Restaurant	De postres tenim crema catalana i [mel] i mató.	For dessert we have crema catalana and curd cheese with honey.
+Terms and conditions	En utilitzar aquest lloc web, accepteu la nostra política de [privadesa].	By using this website, you accept our privacy policy.
+Terms and conditions	Oferta vàlida fins a esgotar [existències].	Offer valid while stocks last.
+Terms and conditions	Els preus inclouen l'IVA i poden canviar sense previ [avís].	Prices include VAT and may change without notice.
+Terms and conditions	Us podeu donar de [baixa] en qualsevol moment sense cap cost.	You can cancel at any time at no cost.
+Terms and conditions	L'empresa no es fa [responsable] dels objectes perduts.	The company accepts no responsibility for lost property.
+Social media post	Per fi de [vacances]! Ens veiem a la tornada.	Finally on holiday! See you when I'm back.
+Social media post	Avui fa un any que vam obrir la botiga. Gràcies pel vostre [suport]!	Today is a year since we opened the shop. Thank you for your support!
+Social media post	Algú em pot [recomanar] un bon lampista a la zona?	Can anyone recommend a good plumber in the area?
+Social media post	No us perdeu el concert d'aquesta nit, serà [genial]!	Don't miss tonight's concert, it's going to be great!
+Social media post	Busquem els [amos] d'aquest gat, trobat ahir al carrer Major.	Looking for the owners of this cat, found yesterday on Carrer Major.
+Product description	Motxilla [resistent] a l'aigua, amb compartiment per a l'ordinador portàtil.	Water-resistant backpack with a laptop compartment.
+Product description	Fabricat amb materials [reciclats].	Made from recycled materials.
+Product description	Inclou carregador i [funda] protectora.	Includes charger and protective case.
+Product description	Apte per al rentaplats i el [microones].	Dishwasher and microwave safe.
+Product description	Garantia de dos anys en tots els nostres [productes].	Two-year guarantee on all our products.
+Housing	El lloguer inclou les despeses de [comunitat].	The rent includes the building service charges.
+Housing	El pis està [moblat] i té calefacció central.	The flat is furnished and has central heating.
+Housing	Es demana un mes de [fiança] i una nòmina.	One month's deposit and a payslip are required.
+Housing	La reunió de [veïns] serà dijous a les vuit a l'entrada.	The residents' meeting will be on Thursday at eight in the entrance hall.
+Housing	El propietari diu que arreglarà la [caldera] la setmana vinent.	The landlord says he'll fix the boiler next week.
+Health	Per demanar [hora] amb el metge de capçalera, truqueu al CAP.	To make an appointment with your GP, call the health centre.
+Health	Ha de venir en [dejú] per a l'anàlisi de sang.	You need to come without having eaten for the blood test.
+Health	El metge m'ha donat la [baixa] per una setmana.	The doctor has signed me off work for a week.
+Health	Beveu molta aigua i [descanseu] uns quants dies.	Drink plenty of water and rest for a few days.
+Health	La farmàcia de [guàrdia] és a la rambla Nova.	The duty chemist is on Rambla Nova.
+Form	Nom i [cognoms]:	Full name:
+Form	Data de [naixement]:	Date of birth:
+Form	Marqueu la casella si voleu rebre informació [comercial].	Tick the box if you wish to receive marketing information.
+Form	Els camps marcats amb un asterisc són [obligatoris].	Fields marked with an asterisk are required.
+Form	Signatura de la persona [interessada]:	Signature of applicant:
+Banking	La vostra targeta ha estat [bloquejada] per motius de seguretat.	Your card has been blocked for security reasons.
+Banking	Mai no us demanarem la [contrasenya] per correu electrònic.	We will never ask for your password by email.
+Banking	La transferència pot trigar fins a dos dies [hàbils].	The transfer can take up to two working days.
+Banking	Per treure diners a l'estranger s'aplica una [comissió] del 2 %.	A 2% fee applies to cash withdrawals abroad.
+Banking	Podeu consultar els vostres [moviments] des de l'aplicació.	You can check your transactions in the app.
+Letter	Estimada àvia: t'escric des de la [platja], on fa un temps meravellós.	Dear Grandma, I'm writing to you from the beach, where the weather is wonderful.
+Letter	Espero que estigueu tots [bé] i que ens veiem aviat.	I hope you're all well and that we'll see each other soon.
+Letter	Moltes gràcies pel regal, m'ha [encantat].	Thank you so much for the present, I loved it.
+Letter	Dona [records] al teu germà de part meva.	Give my regards to your brother.
+Explainer	L'aigua [bull] a 100 graus al nivell del mar.	Water boils at 100 degrees at sea level.
+Explainer	Les abelles són [imprescindibles] per a la pol·linització de molts conreus.	Bees are essential for pollinating many crops.
+Explainer	La Lluna triga uns vint-i-set dies a fer una [volta] a la Terra.	The Moon takes about twenty-seven days to go round the Earth.
+Explainer	El cervell consumeix al voltant del vint per cent de l'[energia] del cos.	The brain uses about twenty per cent of the body's energy.
+Explainer	El català és la llengua [oficial] d'Andorra.	Catalan is the official language of Andorra.
+Explainer	Els volcans es formen on el magma [surt] a la superfície.	Volcanoes form where magma reaches the surface.
+Explainer	Reciclar una llauna d'alumini estalvia molta [energia].	Recycling an aluminium can saves a lot of energy.
+Explainer	Els castells són torres humanes que es [fan] en moltes festes de Catalunya.	Castells are human towers that are built at many festivals in Catalonia.
+Explainer	Les glaceres estan [perdent] massa a un ritme cada cop més ràpid.	Glaciers are losing mass at an ever faster rate.
+Explainer	Per fer pa només calen farina, aigua, sal i [llevat].	To make bread, all you need is flour, water, salt and yeast.
+Explainer	Les tortugues marines poden [viure] més de cinquanta anys.	Sea turtles can live for more than fifty years.
+Explainer	El dia de Sant Jordi és costum regalar un llibre i una [rosa].	On Saint George's Day it's customary to give a book and a rose.
+Explainer	El delta de l'Ebre és una de les zones humides més [importants] de la Mediterrània.	The Ebro Delta is one of the most important wetlands in the Mediterranean.
+Explainer	La paraula "robot" la va [inventar] un escriptor txec.	The word "robot" was invented by a Czech writer.

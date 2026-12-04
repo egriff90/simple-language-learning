@@ -1,4 +1,7 @@
 [
   {"code": "de", "name": "German", "tts": "de-DE", "cards": "data/de/cards.json"},
-  {"code": "pt", "name": "Portuguese", "tts": "pt-PT", "cards": "data/pt/cards.json"}
+  {"code": "pt", "name": "Portuguese", "tts": "pt-PT", "cards": "data/pt/cards.json"},
+  {"code": "fr", "name": "French", "tts": "fr-FR", "cards": "data/fr/cards.json"},
+  {"code": "es", "name": "Spanish", "tts": "es-ES", "cards": "data/es/cards.json"},
+  {"code": "ca", "name": "Catalan", "tts": "ca-ES", "cards": "data/ca/cards.json"}
 ]

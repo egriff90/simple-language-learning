@@ -59,6 +59,19 @@ main { max-width: 640px; margin: 0 auto; }
   padding: 28px 24px;
 }
 .source { color: var(--muted); font-size: 0.85rem; margin-bottom: 14px; }
+.source a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px; }
+.source a:hover { text-decoration-color: currentColor; }
+.kind {
+  display: inline-block;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0 7px;
+  margin-right: 4px;
+  vertical-align: 1px;
+}
 .sentence {
   font-family: var(--serif);
   font-size: 1.6rem;

@@ -1,0 +1,831 @@
+# pt: card id <TAB> word to blank <TAB> English translation. Lines starting with # are ignored.
+# Ids refer to candidates in tools/pools/<lang>/*.jsonl. Order is irrelevant: build_deck.py orders the deck.
+pt-55752-10068	amizade	What friendship is this that I've never seen?
+pt-31971-02533	parece	What do you think, mother?
+pt-16425-00243	onde	And do you know where you're going, madam?
+pt-24401-01653	outra	And where is that other one?
+pt-55682-08416	ficou	The fact is that the nickname stuck.
+pt-69187-10923	filhos	Just as well they had no children!
+pt-40409-04799	escrito	I know no more than what is written there.
+pt-33056-04369	mal	What harm did he do you?
+pt-54829-07911	soubesse	If only I knew what it is I did!
+pt-18220-01147	diz	Look what the Bible says!
+pt-16425-00622	deves	Well, that's what you must do.
+pt-55752-10016	preciso	No more was needed for him to understand.
+pt-31971-03429	sofrer	This is what I call suffering!
+pt-54829-08062	querida	How is my dear mama?
+pt-55682-09022	conta	Pretend that I am your mother.
+pt-24401-01438	mesmo	Well, I shall do the same.
+pt-18220-01168	fome	Man! Clearly there is hunger!
+pt-40409-04760	diferença	That is the whole difference.
+pt-69187-10562	chama	Ah! that's right! What's your name?
+pt-55752-09936	peito	You haven't been well in the chest.
+pt-16384-00022	família	I know what it's about. It's a family matter.
+pt-54829-08114	quero	But I don't want to describe it.
+pt-16425-00253	fale	Do you want me to speak to him?
+pt-40409-05437	chão	Look there at the floor.
+pt-24401-01583	efeito	It didn't have that effect on me.
+pt-55752-09780	rezas	And how are we doing with prayers?
+pt-69187-10453	diabo	What the devil can you do there?
+pt-55682-08346	amigos	We were friends, and he told me nothing.
+pt-55752-10258	doente	Who knows whether she isn't ill?
+pt-33056-03973	confiança	I had the trust of both.
+pt-40409-05306	exemplo	You, for example, what do you do?
+pt-18220-01169	saber	I don't want to know what there is in the Douro.
+pt-54829-07927	ontem	But why didn't you go to the theatre yesterday?
+pt-55682-09020	queria	Everything, everything, he wanted to know everything.
+pt-69187-10451	maldade	That's wicked of you, you know?
+pt-55752-09944	saudades	I miss mama.
+pt-33056-04106	cara	I'll see what face he comes with, she thought.
+pt-55682-08237	motivo	Now that is the private reason.
+pt-31971-02239	brincadeira	I don't mean to say that confession is a joke!
+pt-16425-00537	inimiga	You're not his enemy, are you?
+pt-55752-10240	ciúmes	I came to be jealous of everything and everyone.
+pt-54829-08109	entro	If he's at home, I won't go in.
+pt-40409-06435	pretexto	I only want a pretext.
+pt-69187-11182	asneiras	He should stop talking nonsense!
+pt-16384-00009	assassino	The murderer is a philanthropist!
+pt-55682-09019	justamente	Well, that's exactly what suits us.
+pt-31971-02328	começar	Then it's a matter of going in and starting to enjoy it.
+pt-16425-00612	irmã	That woman we saw is not his sister.
+pt-24401-01624	culpa	What fault is it of hers, poor thing?
+pt-54829-07914	marido	It wasn't her fault if her husband loved her.
+pt-33056-04529	remédio	And what if I give you a remedy for everything?
+pt-69187-10942	beber	And they stayed on drinking.
+pt-31971-02048	dormia	She, upstairs, wasn't sleeping either.
+pt-55752-10401	ar	No, the air might do you harm.
+pt-16425-00331	pede	Pretend it's a sister of yours who is asking you.
+pt-24401-01636	roubou	Who stole my saint?
+pt-16384-00089	testamento	I have my will made.
+pt-55682-08699	note	With you, madam, mind you.
+pt-31971-01813	mesa	The soup is on the table!
+pt-55752-09921	sonhei	At night I dreamed of them.
+pt-55682-09281	descoberta	But don't you want to hear my interesting discovery?
+pt-33056-03948	botas	Yes, happiness is a pair of boots.
+pt-54829-08070	merece	You don't deserve the sacrifices I make for you.
+pt-16425-00393	amanhã	Don't go out tonight, nor tomorrow.
+pt-69187-10796	teve	This Galician is the one to blame for everything!
+pt-40409-04972	nome	And this isn't nice, because everyone has their own name.
+pt-54829-07897	tempo	Have you been here long? he said to me.
+pt-24401-01594	satisfeito	Aren't you satisfied with my ruin?
+pt-69187-10687	lembrou	Only then did she remember the rabbit.
+pt-55682-08892	Talvez	Perhaps the fault lay elsewhere.
+pt-55752-09850	reflexão	This reflection was not mine, but hers.
+pt-33056-04039	capaz	Are you capable of making a sacrifice for me?
+pt-16425-00453	pais	I want absolutely nothing from my parents' house.
+pt-18220-01188	lembro	Twenty-three! if I remember rightly.
+pt-54829-07826	seco	Dry bread is something I can't swallow.
+pt-55752-09744	sangue	The blood was of the same opinion.
+pt-55682-09032	chorar	Well, wasn't it better to dream than to cry?
+pt-31971-03407	fundo	But, deep down, what compensations!
+pt-54829-07653	delírio	It was my delirium beginning.
+pt-55752-10210	loucura	It was a dizziness and a madness.
+pt-24401-01457	custa	Telling them costs them nothing.
+pt-55682-08760	longe	If he knew of some, he was far from knowing them all.
+pt-33056-03907	desespero	Justice would be kept for the case of despair.
+pt-55752-10349	paz	I spent an hour in peace.
+pt-69187-10875	jantar	Dinner was at half past six.
+pt-16425-00134	coração	It's time to open my heart to you, cousin.
+pt-33056-04034	autor	He was no longer the man, he was the author of the manuscript.
+pt-55752-09789	embora	She didn't leave my mother, except to go away.
+pt-31971-02532	mês	Married a month later, her!
+pt-55682-08827	chegou	That's how he arrived at Palha's house.
+pt-55752-10184	alma	Happiness has a good soul.
+pt-54829-07923	aparece	Where do you hide yourself, sir, that you don't appear anywhere?
+pt-16425-00597	poder	I'll manage as best I can.
+pt-55682-09154	pé	One can barely see the tip of one's foot.
+pt-33056-04217	amiga	Such a friend to me she was! So loving!
+pt-54829-07837	valsa	The waltz is a delightful thing.
+pt-55752-10286	mar	Are you going in the sea tomorrow?
+pt-69187-10976	além	And besides, here we are, the two of us.
+pt-16425-00356	dentro	I've already said inside whom I'm looking for.
+pt-31971-03308	hora	It was the canon's dinner hour.
+pt-40409-04599	casar	Well, you can be sure, father, that I shall marry!
+pt-55682-09333	ministro	I believe he will make a good minister.
+pt-33056-04269	paciência	But what patience you have to gather all this! he said.
+pt-55752-09501	zanguei	Even so, I didn't get angry.
+pt-18220-01338	anos	Good God! I thought, how many years I've been in Paris!
+pt-55682-08870	amor	Be quiet, for the love of God!
+pt-55752-09588	porta	When I reached the door, she wasn't laughing.
+pt-69187-10925	engane	May God grant that I'm mistaken!
+pt-55752-09681	alcançar	Ask, I do ask, but asking is not obtaining.
+pt-40409-07538	sempre	But don't trouble yourself, I'm always out.
+pt-54829-07952	Perdeu	He lost his father at the age of ten.
+pt-18220-01173	coitada	Well, poor thing! how could she go?
+pt-31971-03856	novidades	Well, here is the news.
+pt-69187-10458	janelas	I don't need to open windows onto anyone's yard!
+pt-54829-08086	carta	Will you take her a letter right now?
+pt-55682-08780	sentimento	In this case the feeling was different.
+pt-24401-01506	vieste	But how did you come here, Carlos?
+pt-54829-07882	almocei	Look, I haven't even had lunch today.
+pt-55752-09678	estudar	Why shouldn't he go and study law away from here?
+pt-31971-02593	caridade	For the impious there is no charity!
+pt-55682-09494	vontade	He ate little and without appetite.
+pt-18220-01156	verão	These are summer games now, sir!
+pt-33056-04216	dizia	I did wrong, he said, very wrong.
+pt-40409-05844	partiu	Off she went, and she's already settled in.
+pt-24401-01713	horror	I feel astonishment and horror at myself.
+pt-55752-09528	meses	I'll be back in three months.
+pt-18220-01249	prato	It must have been a pretty dish, and perhaps not bad!
+pt-55752-10144	promessa	Your mother made a promise to God to give him a priest, didn't she?
+pt-69187-11175	afinal	Do you have anything to drink at home? he asked at last.
+pt-16425-00390	horas	I'm jealous of all your hours.
+pt-54829-08001	desejar	What more could I wish for, in twenty-four hours?
+pt-24401-01481	cedo	And that afternoon he returned earlier to the convent.
+pt-40409-07000	durante	What had he done during that summer?
+pt-55682-09387	costas	Off we go with the bundle on our backs.
+pt-16384-00012	conheço	I know my authors.
+pt-33056-04243	rindo	Exactly, the other interrupted, laughing.
+pt-18220-01295	esconde	In a poor body a good master hides!
+pt-31971-02062	menina	God bless you, my girl, God bless you!
+pt-54829-07930	luz	That affair, however, was a ray of light.
+pt-55752-09787	padre	So one can enter the seminary and not come out a priest?
+pt-33056-04486	teatro	They got into the carriage and went on to the theatre.
+pt-55752-09984	boas	It was the day of good sensations.
+pt-40409-06597	encontrar	She would cry more if she knew what she was going to find in Paris!
+pt-55682-09166	comprou	Did you buy this here, or have it sent from Paris?
+pt-31971-02679	orgulho	But we must not take pride in our virtue.
+pt-16425-00445	posso	I can't help you, because your father is inexorable.
+pt-40409-06481	cidade	There ought to be an establishment for them in the city.
+pt-18220-01179	relógio	And we're going to have lunch, I reminded them, looking at the clock.
+pt-55682-08980	linda	Well, she was beautiful, by dint of happiness.
+pt-33056-04052	sala	Ready! she said shortly after, coming into the room.
+pt-54829-08160	conselho	I took the advice and came down that way with her.
+pt-69187-11188	cozinha	It was the little girl, who had gone to spy at the kitchen door.
+pt-55752-10333	pedras	The tenderness with which she said this would have moved stones.
+pt-16425-00662	comigo	You will go, you will go with me, my sister.
+pt-31971-03117	cavalheiros	But they might be two gentlemen.
+pt-69187-10777	muito	They were very fond of each other.
+pt-54829-08153	maravilha	At the end of three months, everything was going wonderfully.
+pt-55752-10127	assunto	It wasn't natural that he should confide such a matter to her.
+pt-16425-00571	virtude	I saw virtue in the light of your love.
+pt-54829-07672	mistério	All right, let me stay a while longer, I'm on the trail of a mystery.
+pt-16425-00327	morte	If this becomes known, then they may suspect the men's death.
+pt-18220-00868	vida	What an understanding of life, what a fine intelligence of comfort!
+pt-54829-07642	poeta	I let myself remain between the poet and the sage.
+pt-16384-00001	suave	My existence was well balanced and gentle.
+pt-55682-09394	vizinhança	At night he went to chat with friends from the neighbourhood.
+pt-54829-08028	tarde	It was two in the afternoon when I arrived.
+pt-33056-04307	Menti	I lied, saying that I was unwell.
+pt-55682-09429	rua	He put it in the house and stayed at the door, looking at the street.
+pt-54829-08224	último	This last chapter is all negatives.
+pt-40409-05222	amigo	Now come here, my fine friend, so we can see that.
+pt-55752-10421	melhor	We'll go and see her when she's better.
+pt-55682-09214	pensou	He must be got out of here, thought the girl.
+pt-69187-10904	lástima	It would be a pity if they let her stay here!
+pt-33056-04059	difícil	I told him that, although it was difficult, there was still time to free himself.
+pt-31971-02189	paixão	I love you with passion and despair!
+pt-18220-01208	interessantes	The ladies of my mountains can't be very interesting.
+pt-31971-03709	felizmente	But fortunately Libaninho could not stay long.
+pt-54829-08207	mesma	Sabina said the same thing that night at the theatre.
+pt-16425-00171	velho	The old man expected much from that night of festivities.
+pt-40409-04658	murmurou	More than three years ago, murmured Pedro.
+pt-31971-03352	escrever	And the canon, very grave, went on writing.
+pt-69187-11044	dono	At one in the morning the owner of the café threw them out.
+pt-33056-04206	genro	What choice was there but to accept a son-in-law?
+pt-55752-09521	palavras	I couldn't hear the words that Uncle Cosme began to say.
+pt-18220-01000	chegar	Half past three, we're almost there, Jacinto!
+pt-40409-07532	horrível	This is horrible when one comes from abroad! exclaimed Carlos.
+pt-16425-00552	vergonha	You still say it without shame or horror at yourself!
+pt-69187-10521	ninguém	A dreadful uproar, in which nobody could understand anyone!
+pt-40409-07616	disseram	And that was all they said about Ega's great romantic passion.
+pt-55682-08378	achou	Arriving upstairs, he found the house very well appointed.
+pt-33056-03898	ordem	But this would upset the order of the story.
+pt-16384-00054	vestida	How beautiful she was dressed as a Chinese lady!
+pt-54829-07859	raiva	How tiresome! she said, making a face of anger.
+pt-69187-10802	praia	Wake up, João, to go to the beach.
+pt-55752-10377	primeiro	Send me away from here, but say everything first.
+pt-31971-02805	ombros	The doctor shrugged his shoulders.
+pt-16384-00051	pensativo	I went back home, heavy and pensive.
+pt-18220-01139	gosta	Jacinto likes the mountains.
+pt-55682-08239	rir	Well, you should laugh, my dear.
+pt-55752-09698	pessoas	There were already some people in the sacristy.
+pt-69187-11051	logo	She recognised him at once and ran to open up.
+pt-31971-03046	risinho	She refused, with a little laugh.
+pt-54829-07747	resposta	I've already resigned myself, was my answer, and I kissed her hand.
+pt-69187-10861	luta	The daily struggle went on, as if there had been no interruption.
+pt-31971-03628	apareceu	On Thursday he appeared, sure enough.
+pt-33056-04222	impaciência	Is it false? one of the boys asked impatiently.
+pt-40409-05816	repente	Gastão! she murmured suddenly.
+pt-31971-02581	letra	I saw the original, written in his hand.
+pt-55752-09851	futuro	We were happy; we began to talk about the future.
+pt-16425-00154	sinceridade	Just try asking the heart for sincerity!
+pt-54829-07992	gorda	I found her fatter, and perhaps younger.
+pt-18220-00801	ruínas	I'm dying to admire the ruins!
+pt-40409-05772	braço	Leave the boy alone, she said, touching his arm.
+pt-55752-10253	sabe	God knows what it costs to write them, let alone to tell them.
+pt-55682-08496	olhos	And our man closed his eyes and let himself drift at random.
+pt-69187-10987	Infelizmente	Unfortunately there was someone else in the tavern.
+pt-40409-04707	ferro	Poor thing, he had been brought up with a rod of iron!
+pt-18220-00993	camisa	It wasn't worth changing one's shirt to go up the mountain either!
+pt-55682-09138	acordou	It was a maid who woke them, bringing them coffee.
+pt-69187-10620	proposta	The proposal was cheerfully accepted.
+pt-16384-00044	tranquilidade	There is an austere tranquillity here.
+pt-40409-05508	voz	But anger once again choked his voice.
+pt-54829-08190	coisas	We went on foot, philosophising about things.
+pt-55682-08470	sorrindo	I knew him, said the major, smiling.
+pt-40409-04650	esforço	I know nothing, replied Pedro with a long effort.
+pt-33056-04484	depois	Half an hour later he went to get dressed.
+pt-24401-01493	neta	The grandmother and the granddaughter embraced and wept.
+pt-55752-09769	férias	I explained to him the reason for the holidays.
+pt-33056-03966	esmola	He stopped now in the churchyard to give alms.
+pt-69187-10906	guerra	And the two colours faced each other in the air like a challenge to war.
+pt-54829-07842	misterioso	Well, here, take the mysterious parcel.
+pt-55752-10183	sete	So I waited so many years to get bored in seven days?
+pt-40409-06476	dignidade	And her dignity! exclaimed Carlos.
+pt-55682-09016	banco	Well, let's stay here on this bench.
+pt-54829-07761	aborrecido	I was a little annoyed, uncomfortable.
+pt-55752-10204	escritório	Escobar smiled and told me he was about to go to my office to tell me everything.
+pt-24401-01578	resiste	The saint resists; he kills her.
+pt-31971-02349	garganta	She fell silent, with a sob in her throat.
+pt-33056-04449	quinto	Thus they reached the fifth month.
+pt-69187-10665	radiante	Thank goodness! she exclaimed, radiant.
+pt-54829-07786	Casou	Did you marry? said Marcela at the end of my story.
+pt-18220-01061	campos	Neither from the fields nor from the house did a sound rise.
+pt-18220-01283	doce	Oh Zé Fernandes, what is this little smell that's so sweet, so good?
+pt-33056-03915	língua	But, alas for him! modesty tied his tongue.
+pt-40409-07194	olhar	Ega stood looking at Vilaça.
+pt-40409-07217	lento	The attorney, handkerchief in hand, cast a slow look around.
+pt-40409-05494	desejo	Carlos looked at him with a brutal desire to beat him.
+# --- everyday (Tatoeba) ---
+pt-tat-1656856	fazer	What was I supposed to do?
+pt-tat-770594	pensando	What are you thinking about?
+pt-tat-881912	amigo	It's for a friend of mine.
+pt-tat-873465	embora	It's tomorrow that you're leaving, isn't it?
+pt-tat-869336	virá	He says he won't come.
+pt-tat-879856	mãe	But your mother is going too.
+pt-tat-2668883	Terei	I'll have to do it myself.
+pt-tat-1292725	dela	The new car is hers.
+pt-tat-868853	café	Would you like some coffee, sir?
+pt-tat-890740	coração	She loved him with all her heart.
+pt-tat-871407	dizer	What does this word mean?
+pt-tat-1909533	erro	This was all a mistake.
+pt-tat-4656216	novidade	What I'm saying is nothing new.
+pt-tat-418066	onde	Can I stay at your place? I have nowhere to go.
+pt-tat-9963667	dinheiro	She left money for him.
+pt-tat-1418542	chover	If it doesn't rain, we'll go out.
+pt-tat-4417196	Aconteceu	It happened only a short while ago.
+pt-tat-868807	dormir	I want to sleep a little bit longer.
+pt-tat-1180307	impossível	It's almost impossible to do that.
+pt-tat-5028340	táxi	I'll call a taxi for you.
+pt-tat-2825013	janela	I don't want to open the window.
+pt-tat-871632	porta	There's a man at the door who wants to speak to you.
+pt-tat-2856922	cidade	I need to go into town.
+pt-tat-8402622	Natal	Did you invite her to spend Christmas here?
+pt-tat-404813	mesa	There's an apple on the table.
+pt-tat-5384366	evitar	I did what I could to avoid it.
+pt-tat-885487	julho	My birthday is in July.
+pt-tat-1519445	histórias	Which of the stories do you want me to read?
+pt-tat-889508	ama	She still loves him, even though he no longer loves her.
+pt-tat-4374890	perdoe	I ask you to forgive me.
+pt-tat-3447988	descansar	Can we rest for a bit?
+pt-tat-11036789	estrelas	At night she can see the stars.
+pt-tat-882666	igreja	There's a car in front of the church.
+pt-tat-879563	garrafa	Another bottle of wine, please.
+pt-tat-873454	pescoço	You'll break your neck!
+pt-tat-3649347	segredo	Don't give away my secret.
+pt-tat-2610726	música	We're listening to music, what about you?
+pt-tat-4886448	prova	I should be studying for tomorrow's exam.
+pt-tat-3326658	mesma	We both want the same thing.
+pt-tat-4329277	soa	That sounds strange to me.
+pt-tat-2703291	carteira	I didn't steal your wallet.
+pt-tat-5422037	sonho	I had that dream again.
+pt-tat-9124279	bem	I dance, but not very well.
+pt-tat-3655245	perto	Don't get too close to the fire.
+pt-tat-5006074	estreito	The gate is too narrow for a car.
+pt-tat-5073491	fumar	When did you stop smoking?
+pt-tat-2457404	damos	The three of us get on well.
+pt-tat-4908091	rápido	Run as fast as you can.
+pt-tat-5608092	praia	Classical music isn't my thing.
+pt-tat-4239450	contou	She told me everything last night.
+pt-tat-2092147	esportes	Which sports do you like?
+pt-tat-3679108	resposta	Listen and choose the best answer.
+pt-tat-5030982	céu	There are more stars in the sky than I could count.
+pt-tat-381767	infeliz	He lived an unhappy life.
+pt-tat-390817	ajudei	I helped my father yesterday.
+pt-tat-7162228	esperando	How many people are you expecting?
+pt-tat-8964395	viajar	I hope to travel this weekend.
+pt-tat-1174740	cama	I've been ill in bed since last Friday.
+pt-tat-5073517	aranha	It's a plastic spider.
+pt-tat-11123173	lembrou	Nobody remembered that today was my birthday.
+pt-tat-9447359	barulho	Could you stop making that noise? I'm trying to get some rest.
+pt-tat-5577712	coração	You're breaking my heart.
+pt-tat-2355064	ocasião	Opportunity makes the thief.
+pt-tat-405322	correios	Is there a post office near here?
+pt-tat-8239808	melhorando	I'm getting better and better.
+pt-tat-3367999	divertido	Travelling is interesting and fun.
+pt-tat-3143110	pergunta	Could you repeat the question, please?
+pt-tat-4941699	domingo	Are you busy on Sunday afternoon?
+pt-tat-481183	meses	A year has twelve months.
+pt-tat-5892645	possível	Come on Monday afternoon, if possible.
+pt-tat-10682729	perigosa	This activity is too dangerous for you.
+pt-tat-7360096	relatório	I have a report to hand in tomorrow morning.
+pt-tat-8084250	perigo	My friends are in danger.
+pt-tat-6383065	almoço	You had a beer at lunch, didn't you?
+pt-tat-2672517	zangado	I'm angry with you two.
+pt-tat-2418929	estação	Is there a train station near here?
+pt-tat-3754615	alemão	My German is very limited.
+pt-tat-381677	escondeu	He hid behind the door.
+pt-tat-2068944	herói	They consider him a hero.
+pt-tat-419180	saudades	Your friends will miss you when you leave.
+pt-tat-5027694	gastei	I only spent three dollars.
+pt-tat-5070847	desligar	Make sure you save everything before switching off.
+pt-tat-10657628	idade	You can take part in the meeting whatever your age.
+pt-tat-2668446	martelar	With her heart pounding in her chest, she opened the door.
+pt-tat-6371509	estudar	Have you started learning French yet?
+pt-tat-4631067	nadassem	The teacher told them not to swim in the river.
+pt-tat-1155208	andorinha	One swallow doesn't make a spring.
+pt-tat-1181745	lei	You'll be punished if you break the law.
+pt-tat-5001140	rasguei	I tore my trousers.
+pt-tat-405376	chapéu	She was wearing a black hat.
+pt-tat-8911965	teoria	I couldn't prove my theory.
+pt-tat-12578226	astronauta	It takes many years of training to become an astronaut.
+pt-tat-2104158	pais	Don't depend too much on your parents.
+pt-tat-8911843	acostumei	I finally got used to it.
+pt-tat-6137974	dificuldade	I could solve the problem without any difficulty.
+pt-tat-7203987	medicamentos	What medicines do you usually take with you when you travel?
+pt-tat-2851225	olhada	Please take a look at this photo.
+pt-tat-3697713	vende	He earns five percent of what he sells.
+pt-tat-8423804	relógio	Give me your wallet and your watch.
+pt-tat-5984508	voltaram	They never went back to their country.
+pt-tat-1312090	esgotado	He was exhausted when he got home.
+pt-tat-3450935	sobreviveria	Would you survive alone in the jungle?
+pt-tat-3429739	Levei	It took me three days to read this book.
+pt-tat-9713688	palavras	Don't twist my words.
+pt-tat-405288	cabeça	I've had a lot on my mind these last few days.
+pt-tat-8105226	namorar	At that point I was more concerned with studying than with dating.
+pt-tat-2992272	pão	This bread was made at least three weeks ago.
+pt-tat-380577	falta	We'll all miss you when you go.
+pt-tat-814604	dicionário	Look the word up in the dictionary.
+pt-tat-3657358	espiã	She's suspected of being a spy.
+pt-tat-7589648	biblioteca	It's irritating to hear people talking loudly in a library.
+pt-tat-1245217	chorar	I'd rather laugh with the sinners than cry with the saints.
+pt-tat-12122797	vencem	They're the best football team; they win every game.
+pt-tat-5002551	escada	Grandpa fell down the stairs and hurt himself badly.
+pt-tat-396278	lembranças	My school days will be among my happiest memories.
+pt-tat-11847817	pratos	They brought the plates and put them on the table.
+pt-tat-1392792	açúcar	Lemon tea without sugar, please.
+pt-tat-8757854	suje	Don't get your new trousers dirty.
+pt-tat-4985648	geladas	Their hands were ice-cold.
+pt-tat-2278796	segundos	He waited several seconds and then opened the door.
+pt-tat-5224273	garçom	The waiter spat in the soup.
+pt-tat-5073774	congelados	Biscuits can be frozen.
+pt-tat-11537090	passaportes	We lost our passports on the trip.
+pt-tat-6151618	crise	The financial crisis has reached Brazil.
+pt-tat-6457165	investiu	He invested two hundred dollars in a promising business.
+pt-tat-1488746	trânsito	Many people die in traffic accidents.
+pt-tat-4974211	cavernas	How many caves are there in this area?
+pt-tat-3464024	roupas	The missing boy was identified by his clothes.
+pt-tat-8832726	fuga	We must come up with some means of escape.
+pt-tat-5402969	pesquisas	The party has improved significantly in the polls.
+pt-tat-1380493	passo	At every step we come up against obstacles.
+pt-tat-7441345	rapidamente	The rumours spread quickly.
+pt-tat-6561102	Fumar	Smoking shortens your life.
+pt-tat-9952316	lupa	This small print can only be read with a magnifying glass.
+pt-tat-5074257	rosnou	The dog growled when we approached.
+pt-tat-3704663	chato	Compared with basketball, baseball can be considered slow and boring.
+pt-tat-8142361	Respeitem	Respect yourselves and you will be respected.
+pt-tat-8339979	lobos	I heard wolves howling last night.
+pt-tat-4966649	outono	Olives are harvested in the autumn.
+pt-tat-8622059	abertos	We plan to stay open until we've sold everything.
+pt-tat-690148	possibilidade	Now there's only one possibility.
+pt-tat-3862515	afundar	The ship began to sink.
+pt-tat-7880721	cometendo	He keeps making the same mistake.
+pt-tat-11104444	outubro	The next show will be in October.
+pt-tat-4254204	palavras	Tell me in your own words what happened.
+pt-tat-2105335	rosto	I was puzzled by the expression on her face.
+pt-tat-3433893	copo	Put a little wine in my glass.
+pt-tat-10829433	dias	I read that book in two days.
+pt-tat-7770683	assunto	I'll contact you again to talk about this matter.
+pt-tat-2871423	secador	I use a hairdryer to dry my hair.
+pt-tat-418011	caminho	There's a secret path on the left.
+pt-tat-5073819	ferido	An animal can be much more dangerous when it's injured.
+pt-tat-10760954	rato	A mouse ran under the bed.
+pt-tat-11144590	lojas	We have to hurry, or the shops will close.
+pt-tat-5184657	Mastigue	Chew with your mouth closed.
+pt-tat-3464073	gibis	My sister is always reading comics.
+pt-tat-720970	professora	The teacher made us repeat the word.
+pt-tat-4966697	carta	I've never written a letter in French before.
+pt-tat-4985874	inchados	Her feet were very swollen.
+pt-tat-11767998	trancada	I was surprised to find the door locked.
+pt-tat-5073512	pedra	The diamond is a precious stone.
+pt-tat-8632465	idiomas	The two languages have a lot in common.
+pt-tat-12372360	Encarar	Staring at people is rude.
+pt-tat-4858796	Passei	I spent a long time thinking about this.
+pt-tat-1246572	madruga	The early bird catches the worm.
+pt-tat-6365271	meses	I've been working on this for months.
+pt-tat-5006069	morava	She asked him where he lived.
+pt-tat-5872208	jornal	I folded the newspaper and put it in my briefcase.
+pt-tat-6567349	ingressos	First I'll go to the bank and then I'll buy the tickets.
+pt-tat-5520907	capital	Every country has a capital.
+pt-tat-11114897	afoguei	I nearly drowned in the river.
+pt-tat-6995424	dentes	You should brush your teeth at least twice a day.
+pt-tat-5030177	crítica	Our situation has become critical.
+pt-tat-9846365	galáxia	Astronomers have discovered a galaxy that has almost no dark matter.
+pt-tat-4655723	alergia	Some people are allergic to tomatoes.
+pt-tat-2436300	vista	At first sight the idea seemed absurd.
+pt-tat-5809542	Levanto	I get up at six in the morning.
+pt-tat-4670266	férias	We always spend our holidays at the beach.
+pt-tat-13922487	diverte	He entertains us with his crazy stories.
+pt-tat-10838926	sofá	The ball rolled under the sofa.
+pt-tat-2197657	carne	I'm a vegetarian, so I'd rather not eat meat, if that's all right.
+pt-tat-14005859	mistério	Consciousness remains the greatest mystery of modern science.
+pt-tat-7005839	cabeça	I shook my head a few times.
+pt-tat-6209565	palma	The device fits in the palm of your hand.
+pt-tat-6370602	anos	They've been living in this city for ten years.
+pt-tat-7308349	avisadas	People should be warned about this.
+pt-tat-7902931	disponível	No further information was available.
+pt-tat-2039676	indústria	He works in the car industry.
+pt-tat-3144814	notícias	Bad news travels fast.
+pt-tat-8451906	ônibus	Reluctantly, the children got back on the bus.
+pt-tat-12553382	sujeira	Clean up after your dog in public places.
+pt-tat-748847	árvores	Bears can climb trees.
+pt-tat-5028358	fatias	Cut the cheese into thin slices or small cubes.
+pt-tat-7062566	despencaram	Oil prices plummeted.
+pt-tat-10739039	energia	This air conditioner uses a lot of energy.
+pt-tat-8008929	ladeira	We climbed the steep slope.
+# --- news (Wikinews) ---
+pt-wn-64583-4	dia	We see that every day.
+pt-wn-95378-2	paralisação	I hope there won't be a stoppage.
+pt-wn-94928-7	tremor	So far we haven't felt any tremors.
+pt-wn-41070-22	mudar	That's why he doesn't believe anything will change with this report.
+pt-wn-80380-13	estratégia	This has to do with the legal strategy.
+pt-wn-14841-11	vasculhada	Most of the rooms were not searched.
+pt-wn-80531-16	descartada	A replacement in other posts has not been ruled out either.
+pt-wn-15903-4	socorro	At the hospital the young woman handed over a note in which her mother asked for help.
+pt-wn-88356-6	relatos	The government and the opposition party had different accounts of the case.
+pt-wn-45379-3	lutava	The actress had been fighting cancer since 2012.
+pt-wn-82138-2	venceu	In today's first match, France beat Poland 3-1.
+pt-wn-88546-3	vítimas	There were no immediate reports of casualties.
+pt-wn-6934-3	vaga	The first team to secure its place in the final was São Paulo.
+pt-wn-14841-3	denúncia	The tip-off was made from a public phone between 9 and 10 am.
+pt-wn-6259-4	danos	There is no information that there was any material damage or that anyone was hurt.
+pt-wn-78855-7	dedicou	She dedicated her life to serving our country.
+pt-wn-30680-2	incêndio	The fire is thought to have been caused by an electrical fault.
+pt-wn-79185-10	lado	Looking on the bright side, it's progress.
+pt-wn-64546-6	sucesso	Even so, the talks have been a success.
+pt-wn-19628-12	amizade	"We want the friendship with Bolivia to continue," he declared.
+pt-wn-79185-5	cansado	I didn't feel very tired until the end of the second set.
+pt-wn-84788-5	iniciais	Initial reports put the death toll at around 100 people.
+pt-wn-87366-3	confirmar	Eaton spoke only to confirm his identity.
+pt-wn-89646-1	músico	The musician Caçulinha died today in São Paulo.
+pt-wn-94939-6	internadas	According to the city council, eleven people were taken to hospital.
+pt-wn-69933-11	fila	Nobody jumps the queue, but there is an extra queue.
+pt-wn-50400-8	claramente	However, we clearly need to do more.
+pt-wn-66038-9	afirmação	He provided no data or scientific explanation for this claim.
+pt-wn-59500-4	votação	Voting runs from 8 am to 7:30 pm, the longest in Latin America.
+pt-wn-81553-7	compartilha	Finland shares a 1,340 km border with Russia.
+pt-wn-73021-2	previsto	His testimony was not scheduled until the end of the month, on the 29th.
+pt-wn-76000-13	igualmente	They are equally important for adapting to the climate.
+pt-wn-88998-5	cargo	Modi is scheduled to take office for the third time on 8 June.
+pt-wn-87224-7	queda	A bricklayer died when a wall collapsed.
+pt-wn-93103-4	corpos	More than 10 bodies are still being searched for.
+pt-wn-73021-10	datas	The names and dates have not yet been confirmed on the committee's official page.
+pt-wn-61831-5	confirmada	The news, however, has not yet been confirmed by the Planalto Palace.
+pt-wn-78401-7	traduzida	This interview has been translated and edited for length and clarity.
+pt-wn-63285-3	deteve	In Moscow the police detained 15 people.
+pt-wn-68240-6	aumento	Germany is facing a big rise in infections, hospitalisations and deaths.
+pt-wn-82238-5	levados	They were all taken to the nearest processing centre.
+pt-wn-92047-6	alerta	A red alert, meaning "great danger", indicates a significant health risk.
+pt-wn-71285-3	preocupação	She also expressed concern about infection among children and teenagers.
+pt-wn-90817-7	bloqueios	Several states also imposed lockdowns lasting months during 2020 and 2021.
+pt-wn-92476-84	antigo	The derby between Botafogo and Fluminense is the oldest in Brazilian football.
+pt-wn-73733-4	doses	These 20,000 doses, according to the statement, were a batch that had been set aside.
+pt-wn-71136-6	responderam	White House officials did not immediately respond to a request for comment.
+pt-wn-83713-7	munição	That report did not specify how the live ammunition ended up on the film set.
+pt-wn-1867-3	nasceu	Luís Pinto was born in Faro in 1977.
+pt-wn-96182-7	acionistas	Shareholder approval increases the chance of this happening.
+pt-wn-84538-1	sanções	Japan imposed additional sanctions on North Korea on the 17th.
+pt-wn-70432-1	Golpes	Bank scams via messaging apps are common.
+pt-wn-85456-13	resgate	Rescue teams are at the scene and working to evacuate those who need to be evacuated.
+pt-wn-23092-4	tribunal	He had recently protested about how slowly the court was hearing the appeal.
+pt-wn-69134-11	paixão	She also has a great passion for music and received years of formal piano training.
+pt-wn-84818-11	polêmica	But the measure caused controversy online.
+pt-wn-70742-21	atrasada	The process is behind schedule: under the Constitution it should have been approved in December.
+pt-wn-69933-6	análise	The text is being considered by the full Chamber of Deputies.
+pt-wn-94939-7	energia	According to the regional government, around 320,000 people were left without electricity.
+pt-wn-65193-2	vitória	This is Bottas's ninth Formula 1 win, the second this season.
+pt-wn-92393-1	técnico	Dorival Júnior is no longer the coach of the Brazilian national team.
+pt-wn-56604-4	obras	He is the author of several works on constitutional law and fundamental rights.
+pt-wn-94928-19	monitorando	Even so, Phivolcs is closely monitoring seismic activity in the area, she added.
+pt-wn-94209-5	prêmio	They will share the prize of 11 million Swedish kronor, about 6.2 million reais.
+pt-wn-90592-6	expressivo	This figure becomes more striking when put in the context of the last ten years.
+pt-wn-50879-6	exílio	Jammeh, who fled into exile, did not comment on the allegations.
+pt-wn-79016-12	agricultura	In economic terms, Brazil depends on Russia for agriculture.
+pt-wn-3560-9	assaltantes	After overpowering the family, the robbers demanded money.
+pt-wn-77779-14	adoptado	She was born in Ghana but was adopted by a Swiss family, with whom she grew up.
+pt-wn-95384-6	negociações	Araghchi said that no negotiations between Tehran and Washington are planned at the moment.
+pt-wn-88998-3	assentos	An absolute majority requires 272 seats, and forecasts were that he would win close to 400.
+pt-wn-14620-1	dólar	The dollar continues to fall and closed this Wednesday at 1.671 reais.
+pt-wn-20097-2	julgamento	The examining magistrate decided to send her to trial for perjury and defamation.
+pt-wn-94499-3	adiar	Beijing has now agreed to postpone this expansion by a year.
+pt-wn-66934-5	vacinas	The agreement is part of the government's strategy to develop a diverse portfolio of Covid-19 vaccines.
+pt-wn-95384-17	inspecionadas	Iran's plants have not been inspected by the UN agency responsible for the matter.
+pt-wn-93047-8	nuvem	This cloud is shaped like a tornado's funnel but does not rotate.
+pt-wn-77924-5	condolências	The government of Trinidad and Tobago expressed its condolences over what happened.
+pt-wn-94594-5	sedia	The Amazonian city of Belém is hosting this year's conference.
+pt-wn-93047-15	época	Experts point out that the conditions seen on Friday are unusual for this time of year.
+pt-wn-1867-5	madeira	The exhibition consists of three recent wooden pieces by the artist.
+pt-wn-88213-11	sondagens	Despite the opposition, polls show that most Greeks support the reforms.
+pt-wn-64102-4	demissão	After his dismissal, Zolotonosha was paid for unused holiday days.
+pt-wn-64102-7	embriagado	On 17 July it emerged that Zolotonosha had been arrested for drink-driving.
+pt-wn-14552-4	pulmão	He had high blood pressure, heart problems and lung cancer.
+pt-wn-71174-21	funcionamento	Other businesses will open from 10 am to 6 pm.
+pt-wn-19331-3	cruzam	The film tells the story of four inhabitants of Santiago, Chile, whose lives intersect.
+pt-wn-12581-2	movimentada	The arrest took place during a police stop on a busy avenue in Goiânia.
+pt-wn-92075-6	netos	Carl Gustaf and his wife, Queen Silvia, have eight other grandchildren.
+pt-wn-89646-5	compositor	He was a pianist, accordionist, conductor and composer.
+pt-wn-89539-3	planeja	The Italian president, Sergio Mattarella, plans to visit China in October.
+pt-wn-66778-6	paredes	Looking at the cold white walls, my eyes glazed over.
+pt-wn-62456-6	assinou	On 28 May Trump signed a decree on regulating social media.
+pt-wn-92798-5	tartarugas	Every spring the female turtles return to these beaches to lay eggs in the warm sand.
+pt-wn-51881-2	conferência	Pence was speaking today at a press conference with Australian prime minister Malcolm Turnbull.
+pt-wn-87813-3	agricultores	The organisations warn that the farmers will block all the main roads leading to the capital.
+pt-wn-89513-9	transmitidas	The Paralympic events will be broadcast in more than 100 countries around the globe.
+pt-wn-1377-4	saliva	The virus is transmitted through bodily fluids, including saliva.
+pt-wn-58225-5	lamentou	Lô Borges, also on Facebook, mourned the death of his partner.
+pt-wn-88546-7	avançar	Russian forces are advancing against Ukrainian units.
+pt-wn-77779-7	esqui	She is the only African woman competing in Beijing, where she will race in alpine skiing.
+pt-wn-92798-4	listada	The hawksbill turtle is listed as "Critically Endangered" on the IUCN Red List.
+pt-wn-90918-4	Cinzas	Thick volcanic ash on several roads is slowing evacuation efforts, the official noted.
+pt-wn-12600-2	carnaval	State and municipal bodies worked together in Recife and Olinda, the two biggest centres of carnival.
+# --- literature added December 2026 ---
+pt-16428-00254	tens	What's the matter with you?
+pt-31347-00091	homem	You are a decent man, sir!
+pt-68635-00602	importa	And what does that matter to us?
+pt-29120-00695	passas	How do you spend your time?
+pt-56737-00679	baronesa	Does the baroness already know what's going on?
+pt-29120-01520	esperar	It was to be expected that he would do it.
+pt-55797-00111	sobrinha	Didn't he say anything about his niece?
+pt-23145-00964	vida	Oh, this is the end of my life!
+pt-16428-01234	tardará	Do you know whether your father will be long?
+pt-57001-00042	contente	I'm very pleased, he said.
+pt-42942-00078	culpa	It's your fault too.
+pt-57001-00275	começar	That would be starting the day very badly.
+pt-29120-01561	dever	It is more than a right, it is a duty.
+pt-17515-00311	capaz	And mind you, I'm quite capable of taking you!
+pt-67535-00306	visto	I haven't seen him, but his daughter always comes here.
+pt-44540-00088	noite	At last night came.
+pt-53101-00119	culpa	Can I be to blame for that?
+pt-17515-00303	guia	Nobody guides me!
+pt-67162-00463	dizer	Camargo could say nothing more.
+pt-55797-00690	ficava	I knew where it was, but I hadn't been there yet.
+pt-16428-01671	Conheço	I know Tome, I don't know his daughter.
+pt-57001-00264	livro	That thing was a book.
+pt-67162-00353	irmã	In any case, she won't be your sister.
+pt-55797-00562	trouxe	I was wrong not to put out here yesterday what I brought back with me.
+pt-67162-00361	alegre	The return journey was less cheerful than it used to be.
+pt-29120-00895	estrada	What does it matter to go a few more years without a road?
+pt-56737-01158	custa	Sometimes speaking costs no less than thinking.
+pt-16428-01897	ausência	I hope not to prolong my absence for too long.
+pt-56737-00461	animar	What he did was cheer his friends up.
+pt-16428-00973	espionagem	I will not submit to this spying.
+pt-67535-00723	severamente	What is this? he said sternly.
+pt-55797-00511	concluir	I like to see and foresee, and also to draw conclusions.
+pt-67162-00332	tristeza	That day was the saddest of all for the girl.
+pt-29120-00166	calados	Now kindly be quiet!
+pt-67162-00810	casamento	Is there any reason to delay the wedding?
+pt-44540-00003	história	It's a curious story I'm going to tell you, cousin.
+pt-17515-00136	agradecido	I was so grateful to Our Lord!
+pt-57001-00255	escrevendo	I was just now writing your name, he went on.
+pt-57001-00106	desconfiava	I had suspected it for some time, said the husband gravely.
+pt-29120-00956	segredo	That is the secret of my past.
+pt-53101-00056	paciência	My heart tells me that with some patience everything will be achieved.
+pt-56737-00690	paz	In any case, what was needed was peace, and would there be peace?
+pt-42942-01711	vestir	You can't wear this, it's indecent!
+pt-44540-00045	queixar	Even if he didn't come, I had no right to complain.
+pt-56737-00359	repetindo	Come on, don't answer me by repeating what I say.
+pt-53101-00058	contou	She herself told me everything a moment ago.
+pt-67535-00341	choveu	I'm checking whether it has rained much.
+pt-31347-00011	casar	I have a friend who came to Vila Real to get married.
+pt-57001-00238	pobre	Imagine how the poor lady felt!
+pt-67535-00794	emenda	It was an amendment or something of the sort.
+pt-42942-02013	corredor	And she was going in along the corridor.
+pt-44540-00055	sorria	She always smiled at me and let herself be admired.
+pt-67162-00692	dono	What did you want? the master of the house finally said.
+pt-67162-00880	encanto	She was the charm and the hope of my inn.
+pt-55797-00646	segredo	There's nothing like a great secret for getting spread quickly.
+pt-57001-00248	almoçaram	Mother, daughter and son had lunch.
+pt-55797-00331	necessidade	Politics seems to be a great need for this young man.
+pt-42942-01178	egoísta	How selfish, how rude, how vile!
+pt-17515-00453	sofra	Better that one man suffer than a whole people!
+pt-57001-00087	lutemos	My friends, let us fight to the end!
+pt-67535-00131	dentista	What is a dentist? he wondered to himself.
+pt-67162-00113	flor	Tell Helena that she is the prettiest flower in our garden.
+pt-23145-00746	jornal	He even reads the newspaper in the tub.
+pt-42942-00466	primo	He's very nice, your cousin!
+pt-67535-00532	música	The music stopped for a moment.
+pt-68635-00571	sono	Doesn't he even find relief in sleep?
+pt-29120-01715	vencerás	I trust in God that you will win.
+pt-31347-00485	trabalhou	And so, for three days, the Hero worked.
+pt-31347-00113	chão	And she dropped the muff on the floor.
+pt-57001-00443	singular	You are the most singular thing I have ever seen, in life or in death.
+pt-42942-00646	trovoada	Had he heard the thunder?
+pt-56737-01209	morre	No, Mama is not dying, they both interrupted.
+pt-68635-00398	caminho	If night overtakes me on the way, I'll stay at the Perdizes inn.
+pt-57001-00316	sócios	He liked the company but did not love his partners.
+pt-68635-00107	avó	Here there was a book of hours that had belonged to my late grandmother.
+pt-67535-00349	compreendia	Certainly she was fond of him, but she didn't understand him.
+pt-31347-00427	luxo	What scandalous luxury for a mortal!
+pt-16428-02566	silêncio	In the room the silence was complete.
+pt-29120-00363	alojou	The house where he lodged was close to Augusto's.
+pt-67535-00278	Gostas	Are you very fond of him? asked the godfather.
+pt-56737-00954	inquieto	That whole day was restless and complicated.
+pt-55797-00638	felizes	Good heavens, they seemed even happier than the two of them.
+pt-16428-01415	imaginasse	If I had imagined I could cause you this sorrow, I wouldn't have come.
+pt-23145-00636	melhor	Aunt Arminda is better, she's up and about already.
+pt-42942-00439	ler	She had spent the whole blessed day reading.
+pt-29120-01482	suspeitar	My father seems to suspect someone, but he won't say so plainly.
+pt-23145-00224	rico	You've come back rich today, boy!
+pt-53101-00046	segundos	The baroness looked at her for a few seconds.
+pt-23145-00415	espingarda	And in the cart he was carrying a shotgun.
+pt-16428-00433	coração	I am writing to you in tears and with my heart breaking with pain.
+pt-23145-00783	Coimbra	Well, it was in Coimbra, in my second year at Coimbra.
+pt-67162-00102	coronel	Colonel Macedo had the peculiarity of not being a colonel.
+pt-57001-00093	cadeia	The council did not resist, surrendered, and went from there to jail.
+pt-56737-00697	lojas	He saw people at the shop doors.
+pt-16428-02217	emagrecer	Getting fatter or thinner isn't in a person's own hands.
+pt-53101-00166	lembrou	It never occurred to me to consult him.
+pt-23145-01175	vestido	She looked lovely in a Redfern dress and caused a sensation.
+pt-68635-00541	Acolheu	The latter welcomed him with every kindness and frankness.
+pt-67535-00360	desonesto	It was not excessive or grotesque, but it had a dishonest look.
+pt-67162-00821	aconteceu	What happened?
+pt-44540-00029	queria	What did all this mean?
+pt-16428-02239	faltava	That's all I needed!
+pt-42942-02305	amor	Not that, for the love of God!
+pt-53101-00322	coração	What does your heart say?
+pt-67535-00795	marchar	Do you know that we have to march?
+pt-16428-01193	gosto	Of course, with great pleasure.
+pt-67162-00401	Suponho	I suppose you are asking for more than you told me.
+pt-56737-00891	mundo	Life and the world are nothing else.
+pt-67162-00645	opinião	And what is your opinion?
+pt-42942-01831	anemia	She has anaemia, which we all have.
+pt-23145-01009	culpa	The fault is mine.
+pt-23145-00625	amigos	So we're friends again.
+pt-53101-00082	leve	So do you want me to take you there?
+pt-53101-00135	tia	In the evening she went to her aunt's house.
+pt-29120-00047	azedo	The weather is very sour.
+pt-16428-01648	lembrei	But it wasn't just now that I remembered.
+pt-42942-01505	causa	It's because of Jorge!
+pt-23145-00183	estudante	More than two years ago, I was a student.
+pt-16428-01069	Faze	Do what I tell you.
+pt-17515-00279	viver	What a city for Our Lord to live in!
+pt-56737-01005	saudades	It's the longing for life that is pleasant.
+pt-57001-00387	acontecimento	You can't imagine what an event this was in our house.
+pt-53101-00029	Morreu	He died about a year ago.
+pt-57001-00057	gastou	If he spent what he received so quickly, it's not his fault.
+pt-53101-00321	ontem	He seems to like you a lot, from what he said yesterday, doesn't he?
+pt-16428-01351	sentimentos	All these feelings can be accounted for.
+pt-67162-00310	cantar	It was the first time they had heard her sing.
+pt-16428-01093	mulher	In this whole story a woman's name appears.
+pt-42942-00854	parente	He's my only relative.
+pt-55797-00725	levou	But what became of Noronha?
+pt-29120-01076	compreenderá	But a day will come when you will understand him better.
+pt-56737-00166	rindo	It's nothing, he replied, laughing.
+pt-53101-00216	terrível	The doctor is terrible, she would say.
+pt-17515-00719	engraçado	Negrão is sometimes funny.
+pt-68635-00523	meteu	But where has he got to? one of them asked.
+pt-16428-01306	desejo	I've wanted to go to Porto for a long time.
+pt-53101-00061	bonita	You needn't speak, said Guiomar; I know you think I'm pretty.
+pt-16428-01724	recado	Do we have any message from father?
+pt-53101-00031	perder	You have made me waste a lot of time, sir.
+pt-57001-00150	fácil	I tell you, what you are teaching me is not at all easy.
+pt-29120-01045	diferença	How do you explain this difference between the two?
+pt-56737-00530	calou	Flora meant to say yes, then no, and in the end said nothing.
+pt-56737-00367	pensemos	Then let's think about something else.
+pt-68635-00329	acontecer	I always told you that sooner or later this would happen.
+pt-67162-00318	passeio	The news of the outing did not please her.
+pt-67535-00210	livros	He had no degree, so why meddle with books?
+pt-67535-00417	raro	It was rare for anyone to come from inside to where they were.
+pt-68635-00507	medo	The little girl looked as if she would die of fright.
+pt-44540-00059	viagens	Perhaps nature and travel will save her.
+pt-57001-00188	força	There was a carriage in the street, into which they forced him.
+pt-23145-00876	admirável	And an admirable housewife!
+pt-57001-00124	visitar	Why doesn't Crispim come to visit me? she said every day.
+pt-67162-00647	razão	The main reason is your own reputation.
+pt-53101-00289	destino	I don't know where the wave of fate will throw us tomorrow.
+pt-55797-00486	arrependi	On the way I regretted not having stayed for dinner.
+pt-67162-00313	moças	It was a group of two young women and two young men.
+pt-55797-00761	felizes	I saw all four of them happy.
+pt-56737-00593	pensava	Flora needed not to go, and thought of nothing else.
+pt-23145-00941	ferver	That's why I always need very hot water, boiling.
+pt-55797-00102	comércio	What was there in trade that was not honourable as well as profitable?
+pt-67535-00742	pátria	The homeland comes just below humanity.
+pt-67535-00620	prestígio	His prestige was therefore enormous.
+pt-67535-00686	verdade	A father's modesty had prevented him from telling the whole truth.
+pt-57001-00303	caprichosa	But fortune is fickle.
+pt-67162-00761	sobrinho	The nephew was heading for the dining room.
+pt-56737-01127	cocheiro	The coachman's face was radiant.
+pt-44540-00101	viver	Oh! I want to live! she exclaimed.
+pt-29120-01323	desespero	Ever more blinded by despair, the father no longer listened to her.
+pt-67535-00165	atrapalhado	Everything is so muddled these days, too!
+pt-55797-00002	fora	Most of the time I lived abroad, in various places, and for no short while.
+pt-55797-00560	cortesia	What is certain, though, is that all three spoke to me with esteem and courtesy.
+pt-57001-00345	incomodar	Nor would I take it upon myself to bother others without being sure of the outcome.
+pt-44540-00018	evidência	In the face of the evidence there was nothing more to doubt.
+pt-55797-00676	cartas	They were probably the two letters from the other day.
+pt-57001-00036	dinheiro	And then he took her to the chests where the money was.
+pt-67162-00054	custar	Oh! I confess it will cost me dearly!
+pt-17515-00537	sopro	But the light died under a strong gust.
+pt-67162-00183	silêncio	He leant towards her and broke the silence.
+pt-67162-00307	anjo	Helena was an angel all this time.
+pt-67535-00651	ironicamente	He said the last sentence more slowly and almost ironically.
+pt-68635-00299	feitiço	Could there be some spell on this wine?
+pt-55797-00788	mentira	That is how things went, the lie and its effects.
+pt-44540-00033	felicidade	But I mustn't be selfish and exchange your happiness for an ill-fated love.
+pt-55797-00265	dormir	It will be like sleeping or sweating.
+pt-29120-02200	alegria	At once a flash of joy blazed in his eyes.
+pt-42942-01961	mandar	She was going to send Juliana away!
+pt-16428-02371	mentir	I promise to tell you the truth; I couldn't lie to you anyway.
+pt-44540-00089	desapareceu	The old man jumped up and vanished.
+pt-23145-00552	chuva	The weeping will pass, like the rain.
+pt-23145-00119	grita	And besides, Pereira my friend, in politics whoever shouts loudest gets the most.
+pt-67535-00504	preguiça	It couldn't be just laziness or indolence.
+pt-53101-00158	cadeira	The Englishwoman drew her chair closer.
+pt-53101-00298	acordou	The next morning the baroness woke up more cheerful than usual.
+pt-53101-00325	carta	Read this letter yourself.
+pt-42942-02322	compreende	She neither hears, nor understands, nor feels.
+pt-17515-00217	saúde	Besides, I'm also glad that you're in good health.
+pt-42942-01644	joelhos	And she went and sat on Jorge's knees.
+pt-23145-00602	adormecer	My dear Gonçalo, we can't fall asleep.
+pt-16428-00857	descoberta	It's true! What was I forgetting? We made a great discovery tonight, man!
+pt-16428-01913	padrinho	Berta was left alone with her godfather.
+pt-55797-00314	palácio	I'm going to the presidential palace.
+pt-67535-00572	dirigida	I have here a letter from Neves, addressed to you.
+pt-31347-00167	fazenda	The sale of the farm had been completed.
+pt-42942-01751	respondeu	Luiza didn't answer and went into the living room.
+pt-17515-00483	pátria	That is how I would find my homeland.
+pt-53101-00036	respondeu	It's her, Guiomar replied.
+pt-42942-01799	tapou	Julião almost covered her mouth with his hand.
+pt-44540-00024	camarote	My heart was about to leap out when I opened the door of the box and went in.
+pt-53101-00210	decisivo	But Guiomar's vote was decisive.
+pt-53101-00256	conselho	The advice was followed to the letter.
+pt-56737-00674	atravessar	Aires went to the window to watch him cross the street.
+pt-67162-00908	voz	I approached Angela's garden and heard my daughter's voice.
+pt-31347-00173	romances	For months it was a constant devouring of novels.
+pt-23145-00995	agradecer	We must thank God, Bento.
+pt-53101-00154	esperar	Guiomar stopped, as if waiting for the other woman to say something.
+pt-67162-00716	sentou	He went back to his chair and sat down.
+pt-67535-00846	semanas	Only now can I answer the letter I received almost two weeks ago.
+pt-31347-00145	Londres	I've seen him since, several times, when passing through London.
+pt-16428-00771	consequências	It wasn't the consequences of the fact that frightened him.
+pt-56737-00997	contradição	She felt the contradiction, without daring to face it for long.
+pt-55797-00116	namorados	He saw her again, was seen by her, and they ended up sweethearts.
+pt-29120-01129	ambiciosos	Believe me, sometimes it's easier to serve the ambitious.
+pt-57001-00097	tossia	And he coughed with some difficulty.
+pt-53101-00091	desdém	Guiomar made a gesture of disdain.
+pt-55797-00214	novidade	Fidelia would run to tell her uncle the news.
+pt-67162-00255	sorriso	A pitying smile was the doctor's first answer.
+pt-31347-00174	espírito	In this way an artificial, idealised world was taking shape in his mind.
+pt-31347-00168	beijo	Then he gave her that kiss at the mill.
+pt-17515-00475	acaso	And did the Rabbi by any chance turn you away?
+pt-55797-00505	recusei	Having another visit to make, I declined.
+pt-57001-00225	margens	Either you give me both banks, or I'll break one of your ribs.
+pt-53101-00339	pretendente	The baroness replied that same afternoon to the happy suitor.
+pt-31347-00082	saudade	He was seized with longing for all his simple, secluded, placid past.
+pt-17515-00291	cafézinho	I think I'll have a little coffee too!
+pt-42942-01279	sensata	Still, I find regular mealtimes very sensible.
+pt-55797-00723	inveja	People are already talking about the wedding with some insistence, considerable admiration and probably envy.
+pt-67162-00932	botequim	One day, having lunch in a café, I read the news of the councillor's death.
+pt-17515-00122	chá	The magistrate paid for the tea, nobly.
+pt-67162-00899	solidão	Death and poverty had created complete solitude around me.
+pt-44540-00013	perfumes	Don't be surprised, cousin, I have a theory about perfumes.
+pt-57001-00450	patologia	Yes, beloved reader, we are going to enter the realm of pathology.
+pt-44540-00022	multidão	Separated from her for a moment by the crowd, I was going to follow her.
+pt-53101-00317	obedeceu	The Englishwoman obeyed and left.
+pt-31347-00214	trutas	The trout were, indeed, heavenly.
+pt-31347-00408	ceia	Then he clapped his hands and furiously demanded supper.
+pt-57001-00413	escadas	When the others came to, the narrator had gone down the stairs.
+pt-57001-00222	durou	The paper lasted four issues.
+pt-53101-00300	recebeu	Around midday the baroness received a letter from Luiz Alves.
+pt-67162-00566	pecados	Oh! then the sins are light ones! concluded Dona Ursula.
+pt-44540-00072	pescador	At that moment an old fisherman was dragging his canoe onto the beach.
+pt-57001-00140	sintoma	There's an eloquent symptom, there's a hope.
+pt-53101-00006	suspirou	Poor boy! he sighed inwardly.
+pt-68635-00712	braços	And with his arms raised he was waving to Manecão.
+pt-55797-00387	fome	I woke up hungry, washed, dressed, and came first to write this.
+pt-16428-02445	cortinas	Jorge, almost trembling, drew back the bed curtains.
+pt-57001-00235	desculpa	Leandrinho, dismayed, apologised to Eulalia.
+pt-67162-00121	tempestade	Estacio watched the storm murmur, grow and break.
+pt-29120-01006	prima	A very good night, cousin Magdalena.
+pt-67162-00785	ancião	Estacio started and looked at the old man without answering.
+pt-23145-00473	vento	That light little body, which the wind could carry off, held a heroic soul.
+pt-53101-00236	palavra	Guiomar withdrew without saying a word.
+pt-56737-00464	costume	Don't take up that habit, reader.
+pt-16428-00671	cozinha	Clemente stayed sullen at the back of the kitchen.
+pt-53101-00281	rapidamente	Luiz Alves went over to the light and quickly read what was written there.
+pt-68635-00486	pomar	The young man signalled that he would obey and vanished at once into the darkness of the orchard.
+pt-57001-00399	solidão	My loneliness took on enormous proportions.
+pt-68635-00295	borboletas	And, letting out a loud, drawn-out "one!", he seized the butterfly net.
+pt-17515-00518	chuva	The rain! replied Eliezer calmly.
+pt-29120-01475	curiosidade	Henrique watched Magdalena's movements and face with curiosity.
+pt-68635-00664	gesto	Manecão had not made the slightest gesture.
+pt-67162-00807	mortos	Peace to the dead! observed Melchior.
+pt-31347-00059	chorar	Macário burst into tears; the sobs came violent and desperate.
+pt-53101-00259	fatal	You've said the fatal word! exclaimed Luiz Alves.
+pt-68635-00620	balbuciou	What's that? he stammered, staring at Cirino.
+pt-68635-00726	caridade	They were signs of the miner Antonio Cesário's charity.
+pt-17515-00039	domingos	On Sundays the card games went on.
+pt-67162-00762	simpatia	Estacio listened to her without any sign of sympathy.
+pt-53101-00350	demônio	A devil! exclaimed Luiz Alves, laughing.
+pt-67162-00757	demora	Dona Ursula resigned herself to the delay.

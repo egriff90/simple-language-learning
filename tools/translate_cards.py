@@ -5,12 +5,14 @@ using Claude, writing a curation TSV that you then review by hand.
 Usage:
     pip install anthropic
     export ANTHROPIC_API_KEY=...        # or `ant auth login`
-    python3 tools/translate_cards.py --lang de --start 0 --count 100 --out tools/de_curation_draft.tsv
+    python3 tools/translate_cards.py --lang de --pool tools/pools/de/lit2.jsonl \
+        --start 0 --count 100 --out tools/de_draft.tsv
 
-Reads data/<lang>/candidates.jsonl (from extract_sentences.py) and writes lines of
-    <candidate index> TAB <word to blank> TAB <English translation>
-in the same format tools/<lang>_curation.tsv uses, so you can review, delete the
-bad ones, and paste the survivors into the real curation file before running
+Reads a candidate pool (from extract_sentences.py, extract_tatoeba.py or
+extract_wikinews.py) and writes lines of
+    <card id> TAB <word to blank> TAB <English translation>
+in the same format tools/curation/<lang>.tsv uses, so you can review, delete the
+bad ones, and append the survivors to the curation file before running
 build_deck.py.
 """
 import argparse
@@ -21,7 +23,7 @@ from pathlib import Path
 import anthropic
 
 ROOT = Path(__file__).resolve().parent.parent
-LANG_NAMES = {"de": "German", "fr": "French", "pt": "Portuguese"}
+LANG_NAMES = {"de": "German", "fr": "French", "pt": "Portuguese", "es": "Spanish", "ca": "Catalan"}
 BATCH = 25
 
 SCHEMA = {
@@ -50,7 +52,7 @@ SCHEMA = {
 def translate_batch(client, lang_name, batch):
     listing = "\n".join(f"{c['_idx']}\t{c['text']}\t(suggested blank: {c['blank']})" for c in batch)
     prompt = (
-        f"These are sentences from classic {lang_name} literature, for use as fill-in-the-blank "
+        f"These are {lang_name} sentences (from literature, everyday examples or news), for use as fill-in-the-blank "
         f"flashcards for an intermediate learner. For each sentence give:\n"
         f"- translation: a natural, faithful English translation of the whole sentence\n"
         f"- blank: the single word (copied exactly as it appears) that would make the best cloze "
@@ -75,12 +77,13 @@ def translate_batch(client, lang_name, batch):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--lang", required=True)
+    ap.add_argument("--pool", required=True, help="e.g. tools/pools/de/lit2.jsonl")
     ap.add_argument("--start", type=int, default=0)
     ap.add_argument("--count", type=int, default=100)
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
 
-    path = ROOT / "data" / args.lang / "candidates.jsonl"
+    path = Path(args.pool)
     cands = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
     for i, c in enumerate(cands):
         c["_idx"] = i
@@ -107,7 +110,7 @@ def main():
             if not c or not it["keep"]:
                 continue
             blank = it["blank"] if it["blank"] in c["text"] else c["blank"]
-            rows.append(f"{it['index']}\t{blank}\t{it['translation'].strip()}")
+            rows.append(f"{c['id']}\t{blank}\t{it['translation'].strip()}")
         print(f"translated {min(b + BATCH, len(chunk))}/{len(chunk)}", file=sys.stderr)
 
     Path(args.out).write_text("# Draft from translate_cards.py - review before merging into the curation file\n"

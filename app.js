@@ -86,8 +86,18 @@
   }
 
   // ---------- answer checking ----------
-  const normalise = (s) => s.trim().toLowerCase().replace(/ß/g, "ss").replace(/[.,!?;:"]+$/g, "");
-  const isCorrect = (typed, answer) => normalise(typed) === normalise(answer);
+  // "ok": exact (ignoring case, ß/ss, trailing punctuation). "accents": right apart from accents,
+  // umlauts, ç, or the Catalan middle dot, which still counts as right but is pointed out.
+  const normalise = (s) => s.trim().toLowerCase().replace(/ß/g, "ss").replace(/l\.l/g, "l·l").replace(/[.,!?;:"]+$/g, "");
+  const stripMarks = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u00b7/g, "");
+  function check(typed, answer) {
+    const t = normalise(typed), a = normalise(answer);
+    if (t === a) return "ok";
+    if (t && stripMarks(t) === stripMarks(a)) return "accents";
+    const umlauts = (s) => s.replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue");
+    if (t && t === umlauts(a)) return "accents";   // "fuer" for "für" on a keyboard without umlauts
+    return "wrong";
+  }
 
   // ---------- speech ----------
   let voices = [];
@@ -119,6 +129,33 @@
     el.stats.textContent = `Due ${dueCount} · New today ${newShownToday()}/${newAllowance()} · Seen ${seen} of ${state.cards.length}`;
   }
 
+  const KIND_LABELS = { literature: "Literature", everyday: "Everyday", news: "News", practical: "Practical" };
+  function renderSource(card) {
+    const s = card.source || {};
+    const kind = card.kind || "literature";
+    let text;
+    if (kind === "literature") text = `${s.author}, ${s.title}${s.year ? ` (${s.year})` : ""}`;
+    else if (kind === "news") text = `${s.author}: ${s.title}${s.year ? ` (${s.year})` : ""}`;
+    else if (kind === "everyday") text = s.author ? `${s.title}, sentence by ${s.author}` : s.title;
+    else text = `${s.title}, written for this app`;
+    el.source.textContent = "";
+    const tag = document.createElement("span");
+    tag.className = `kind kind-${kind}`;
+    tag.textContent = KIND_LABELS[kind] || kind;
+    el.source.append(tag, " ");
+    if (s.url) {
+      const a = document.createElement("a");
+      a.href = s.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = text;
+      if (s.license) a.title = s.license;
+      el.source.append(a);
+    } else {
+      el.source.append(text);
+    }
+  }
+
   function renderCard(card) {
     state.current = card;
     state.phase = "answer";
@@ -126,7 +163,7 @@
     el.done.hidden = true;
     el.feedback.hidden = true;
     el.hint.hidden = false;
-    el.source.textContent = `${card.source.author}, ${card.source.title} (${card.source.year})`;
+    renderSource(card);
     el.preTranslation.hidden = !state.settings.showFirst;
     el.preTranslation.textContent = card.translation;
 
@@ -142,8 +179,9 @@
     input.focus();
   }
 
-  function renderFeedback(typed, ok) {
+  function renderFeedback(typed, result) {
     const card = state.current;
+    const ok = result !== "wrong";
     state.phase = "feedback";
     el.sentence.textContent = "";
     const [before, after] = card.cloze.split("___");
@@ -159,7 +197,9 @@
     }
     el.sentence.append(okSpan, after);
 
-    el.verdict.textContent = ok ? "Correct" : typed.trim() ? "Not quite" : "Revealed";
+    el.verdict.textContent = result === "ok" ? "Correct"
+      : result === "accents" ? `Correct, but mind the spelling: ${card.answer}`
+      : typed.trim() ? "Not quite" : "Revealed";
     el.verdict.className = `verdict ${ok ? "ok" : "bad"}`;
     el.translation.textContent = card.translation;
     el.preTranslation.hidden = true;
@@ -193,7 +233,8 @@
     const card = state.current;
     const input = $("answer");
     const typed = input ? input.value : "";
-    const ok = isCorrect(typed, card.answer);
+    const result = check(typed, card.answer);
+    const ok = result !== "wrong";
     const now = Date.now();
     const recs = state.progress.cards;
     const isNew = !recs[card.id];
@@ -209,7 +250,7 @@
     state.recent.push(card.id);
     if (state.recent.length > RECENT_WINDOW) state.recent.shift();
     saveProgress();
-    renderFeedback(typed, ok);
+    renderFeedback(typed, result);
   }
 
   el.form.addEventListener("submit", (e) => { e.preventDefault(); submit(); });

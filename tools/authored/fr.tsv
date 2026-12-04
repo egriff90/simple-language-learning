@@ -1,0 +1,209 @@
+# Sentences written for the app (kind "practical"): everyday written French that literature,
+# Tatoeba and news don't cover. <register> TAB <sentence with the [blank]> TAB <English>.
+# Ordinary spaces before ? ! : are fine; build_deck.py applies French typography.
+# The card id is a hash of the sentence, so editing a sentence makes it a new card.
+Notice	En raison de travaux, l'agence sera [fermée] du 3 au 7 juin.	Because of building work, the branch will be closed from 3 to 7 June.
+Notice	Merci de refermer la porte derrière vous pour que le chat ne [sorte] pas.	Please close the door behind you so the cat doesn't get out.
+Notice	Stationnement [interdit] devant le portail, jour et nuit.	No parking in front of the gate, day or night.
+Notice	L'ascenseur sera hors [service] mardi de 9 h à 12 h.	The lift will be out of service on Tuesday from 9 am to 12 noon.
+Notice	Les poubelles doivent être sorties la [veille] au soir du ramassage.	Bins must be put out the evening before collection.
+Notice	Une coupure d'eau est prévue demain matin pour [réparer] une canalisation.	The water will be cut off tomorrow morning to repair a pipe.
+Notice	Les articles soldés ne sont ni repris ni [échangés].	Sale items can be neither returned nor exchanged.
+Notice	Toilettes [réservées] à la clientèle.	Toilets for customers only.
+Notice	Ouvert du lundi au samedi de 9 h à 19 h. [Fermé] le dimanche.	Open Monday to Saturday, 9 am to 7 pm. Closed on Sundays.
+Notice	Veuillez [patienter], un conseiller va vous recevoir.	Please wait, an adviser will see you shortly.
+Notice	Attention, sol [glissant].	Caution, slippery floor.
+Notice	Il est interdit de fumer dans l'[enceinte] de l'établissement.	Smoking is not allowed anywhere on the premises.
+Notice	Prière de ne pas [déranger].	Please do not disturb.
+Email	Vous trouverez ci-joint le [devis] que vous m'avez demandé la semaine dernière.	Please find attached the quote you asked me for last week.
+Email	Je vous prie de m'excuser pour ce [retard] de réponse.	Please accept my apologies for the late reply.
+Email	Dans l'[attente] de votre retour, je vous souhaite une bonne journée.	Looking forward to hearing from you, have a good day.
+Email	Pourrions-nous [décaler] la réunion à jeudi après-midi ?	Could we move the meeting to Thursday afternoon?
+Email	Malheureusement, je ne pourrai pas être [présent] à la réunion de demain.	Unfortunately I won't be able to attend tomorrow's meeting.
+Email	Je vous prie d'agréer, Madame, l'expression de mes [salutations] distinguées.	Yours faithfully.
+Email	Je reste à votre [disposition] pour tout renseignement complémentaire.	I remain at your disposal for any further information.
+Email	Je suis en [congé] jusqu'au 15 et je vous répondrai dès mon retour.	I'm on leave until the 15th and will reply as soon as I'm back.
+Email	Pourriez-vous m'envoyer le [tableau] mis à jour d'ici vendredi ?	Could you send me the updated spreadsheet by Friday?
+Email	Je me permets de vous [relancer] au sujet de ma demande du 2 mars.	I'm following up on my request of 2 March.
+Email	Merci d'avance pour votre [aide].	Thanks in advance for your help.
+Email	Je vous mets en [copie] le responsable du projet.	I'm copying in the project manager.
+Text message	J'arrive dans cinq minutes, [garde]-moi une place !	I'll be there in five minutes, save me a seat!
+Text message	J'ai oublié mes [clés], tu es à la maison ?	I forgot my keys, are you home?
+Text message	Le train a vingt minutes de [retard], commencez sans moi.	The train is twenty minutes late, start without me.
+Text message	Tu peux prendre du pain en [rentrant] ?	Can you pick up some bread on your way home?
+Text message	Je te [rappelle] ce soir, là je suis en réunion.	I'll call you back this evening, I'm in a meeting right now.
+Text message	Joyeux anniversaire ! Plein de [bisous].	Happy birthday! Lots of love.
+Text message	On se [retrouve] devant le cinéma à huit heures ?	Shall we meet in front of the cinema at eight?
+Text message	Tu as vu mon [chargeur] ? Je crois que je l'ai laissé chez toi.	Have you seen my charger? I think I left it at your place.
+Text message	Préviens-moi quand tu es bien [arrivée].	Let me know when you've got there safely.
+Text message	Merci de m'avoir [ramené] hier soir !	Thanks for driving me home last night!
+Text message	Désolé, je me suis [endormi] et j'ai raté ton appel.	Sorry, I fell asleep and missed your call.
+Text message	On va boire un [verre] après le boulot ?	Shall we go for a drink after work?
+Instructions	Appuyez sur le [bouton] vert pour lancer le programme.	Press the green button to start the programme.
+Instructions	Lire [attentivement] la notice avant utilisation.	Read the instructions carefully before use.
+Instructions	Débranchez l'appareil avant de le [nettoyer].	Unplug the appliance before cleaning it.
+Instructions	Insérez votre carte et [composez] votre code confidentiel.	Insert your card and enter your PIN.
+Instructions	Conservez votre [billet] jusqu'à la fin du trajet.	Keep your ticket until the end of your journey.
+Instructions	En cas d'incendie, n'utilisez pas les [ascenseurs].	In case of fire, do not use the lifts.
+Instructions	Lavage à la main à l'eau [froide], ne pas utiliser d'eau de Javel.	Hand wash in cold water; do not use bleach.
+Instructions	Pour réinitialiser votre mot de passe, cliquez sur le [lien] que nous vous avons envoyé.	To reset your password, click the link we sent you.
+Instructions	Tenir hors de [portée] des enfants.	Keep out of reach of children.
+Instructions	Assemblez les pièces dans l'[ordre] indiqué sur le schéma.	Assemble the parts in the order shown in the diagram.
+Instructions	Composter son billet avant de [monter] dans le train.	Validate your ticket before boarding the train.
+Recipe	Laissez [reposer] la pâte pendant une demi-heure.	Let the dough rest for half an hour.
+Recipe	Assaisonnez le poisson avec du sel, de l'ail et un filet d'[huile] d'olive.	Season the fish with salt, garlic and a drizzle of olive oil.
+Recipe	Enfournez dans un [four] préchauffé à 180 degrés pendant 25 minutes.	Bake in an oven preheated to 180 degrees for 25 minutes.
+Recipe	Ajoutez les pommes de terre coupées en [rondelles].	Add the potatoes, cut into slices.
+Recipe	Remuez sans cesse pour que la sauce n'[attache] pas.	Stir constantly so the sauce doesn't stick.
+Recipe	Battez les blancs en [neige] ferme.	Beat the egg whites until stiff.
+Recipe	Faites revenir l'oignon dans le [beurre] jusqu'à ce qu'il soit doré.	Fry the onion in butter until golden.
+Recipe	Faites tremper les haricots toute la [nuit].	Soak the beans overnight.
+Recipe	Servez bien frais, décoré de feuilles de [menthe].	Serve well chilled, garnished with mint leaves.
+Recipe	Ajoutez une [pincée] de sel et mélangez bien.	Add a pinch of salt and mix well.
+Recipe	Laissez [mijoter] à feu doux pendant deux heures.	Leave to simmer over a low heat for two hours.
+Advert	À louer : deux-pièces avec [balcon], proche du métro.	To let: one-bedroom flat with balcony, near the metro.
+Advert	Restaurant recherche serveur [expérimenté] pour les week-ends.	Restaurant seeks experienced waiter for weekends.
+Advert	Vends vélo en bon [état], très peu servi.	Bicycle for sale in good condition, hardly used.
+Advert	Cours [particuliers] de mathématiques pour collégiens et lycéens.	Private maths lessons for secondary school pupils.
+Advert	Chambre [meublée] à louer pour étudiant, charges comprises.	Furnished room to let for a student, bills included.
+Advert	Deux achetés, le troisième [offert] !	Buy two, get the third free!
+Advert	Livraison [gratuite] dès 50 euros d'achat.	Free delivery on orders over 50 euros.
+Advert	Places [limitées] : inscrivez-vous dès maintenant !	Limited places: sign up now!
+Advert	Famille cherche [nounou] sérieuse avec références, du lundi au vendredi.	Family seeks reliable nanny with references, Monday to Friday.
+Review	Le service était aimable, mais les plats sont arrivés [froids].	The service was friendly, but the food arrived cold.
+Review	La chambre était petite mais très [propre] et calme.	The room was small but very clean and quiet.
+Review	Je ne recommande pas : la commande est arrivée avec deux semaines de [retard].	Not recommended: the order arrived two weeks late.
+Review	Produit de très bonne [qualité], livré avant la date prévue.	Very good quality product, delivered ahead of schedule.
+Review	Le livre démarre lentement, mais ensuite impossible de le [lâcher].	The book starts slowly, but after that you can't put it down.
+Review	Un peu [cher], mais ça vaut vraiment le coup.	A bit pricey, but it's really worth it.
+Review	La batterie ne tient même pas une [journée] entière.	The battery doesn't even last a whole day.
+Review	Accueil chaleureux et cuisine [savoureuse], nous reviendrons !	Warm welcome and tasty food, we'll be back!
+Official letter	Vous êtes prié de vous présenter à nos services muni de votre [pièce] d'identité.	You are asked to come to our office with your identity document.
+Official letter	La date [limite] de dépôt de la déclaration est fixée au 30 juin.	The deadline for filing the return is 30 June.
+Official letter	Nous avons le plaisir de vous informer que votre demande a été [acceptée].	We are pleased to inform you that your application has been accepted.
+Official letter	Si vous contestez cette décision, vous pouvez déposer un [recours] dans un délai de deux mois.	If you dispute this decision, you may lodge an appeal within two months.
+Official letter	À défaut de paiement avant la date d'[échéance], une majoration de 10 % sera appliquée.	If payment is not received by the due date, a 10% surcharge will be applied.
+Official letter	Merci de joindre une copie de votre [justificatif] de domicile.	Please enclose a copy of your proof of address.
+Official letter	Votre [allocation] vous sera versée à compter du 1er mars.	Your allowance will be paid from 1 March.
+Official letter	Veuillez trouver ci-dessous le [montant] de votre impôt pour l'année en cours.	Below is the amount of your tax for the current year.
+Announcement	Mesdames et messieurs, le train à destination de Lyon va entrer en gare [voie] 2.	Ladies and gentlemen, the train to Lyon is arriving at platform 2.
+Announcement	Pour des raisons de sécurité, ne laissez pas vos bagages sans [surveillance].	For security reasons, do not leave your luggage unattended.
+Announcement	La bibliothèque [fermera] ses portes dans quinze minutes.	The library will close in fifteen minutes.
+Announcement	Les passagers du vol pour Marseille sont priés de se présenter à la porte 12 pour l'[embarquement].	Passengers on the flight to Marseille are asked to go to gate 12 for boarding.
+Announcement	Prochain arrêt : Bastille. [Descente] à gauche.	Next stop: Bastille. Exit on the left.
+Announcement	Le spectacle va [commencer]. Merci d'éteindre vos téléphones portables.	The show is about to begin. Please switch off your mobile phones.
+Announcement	En raison d'un incident technique, le trafic est [interrompu] sur la ligne 4.	Because of a technical problem, service is suspended on line 4.
+Weather	Ciel très nuageux avec quelques [averses] sur le littoral.	Very cloudy skies with a few showers on the coast.
+Weather	Les températures vont [chuter] jusqu'à moins cinq degrés dans l'Est.	Temperatures will fall to minus five degrees in the east.
+Weather	Météo-France a placé le département en vigilance orange [canicule].	Météo-France has put the département on an orange heatwave alert.
+Weather	Un vent [violent] soufflera sur la Bretagne dans la nuit.	A strong wind will blow over Brittany overnight.
+Weather	Risque de [grêle] et d'orages en fin de journée.	Risk of hail and thunderstorms late in the day.
+Weather	Le brouillard se [dissipera] en milieu de matinée.	The fog will clear by mid-morning.
+Medicine leaflet	Prendre un comprimé toutes les huit heures, de [préférence] au cours des repas.	Take one tablet every eight hours, preferably with meals.
+Medicine leaflet	Ce médicament peut provoquer une [somnolence].	This medicine may cause drowsiness.
+Medicine leaflet	Si les symptômes persistent, consultez votre [médecin].	If symptoms persist, consult your doctor.
+Medicine leaflet	Ne pas prendre à [jeun].	Do not take on an empty stomach.
+Medicine leaflet	À conserver à température ambiante, à l'abri de la lumière et de l'[humidité].	Store at room temperature, away from light and moisture.
+Medicine leaflet	Prévenez votre médecin si vous êtes [enceinte] ou si vous allaitez.	Tell your doctor if you are pregnant or breastfeeding.
+Medicine leaflet	Ne pas [dépasser] la dose prescrite.	Do not exceed the prescribed dose.
+Workplace	La réunion d'équipe est [repoussée] à dix heures et demie.	The team meeting has been put back to half past ten.
+Workplace	Qui s'occupe d'envoyer le [compte] rendu de la dernière réunion ?	Who's sending the minutes of the last meeting?
+Workplace	Demain je suis en [télétravail], mais vous pouvez m'appeler.	Tomorrow I'm working from home, but you can call me.
+Workplace	J'aimerais poser quelques jours de [congés] en août.	I'd like to take a few days' leave in August.
+Workplace	Mon [contrat] se termine en décembre et je ne sais pas encore s'il sera renouvelé.	My contract ends in December and I don't know yet whether it will be renewed.
+Workplace	Je vais [partager] mon écran pour vous montrer les chiffres.	I'll share my screen to show you the figures.
+Workplace	La date de livraison du projet a été [reportée] au mois prochain.	The project delivery date has been postponed until next month.
+Workplace	C'est le dernier jour de notre [stagiaire] aujourd'hui.	It's our intern's last day today.
+Workplace	Quelqu'un peut me [remplacer] à la réunion de quinze heures ?	Can someone stand in for me at the three o'clock meeting?
+School notice	Les parents d'élèves sont [conviés] à une réunion vendredi à 18 h.	Parents are invited to a meeting on Friday at 6 pm.
+School notice	Les élèves doivent apporter leur [tenue] de sport le mercredi.	Pupils must bring their PE kit on Wednesdays.
+School notice	Les cours se terminent le 20 et les bulletins seront [distribués] le 27.	Classes end on the 20th and reports will be handed out on the 27th.
+School notice	Les [inscriptions] pour l'année prochaine sont ouvertes jusqu'au 15 décembre.	Registration for next year is open until 15 December.
+School notice	Il n'y aura pas classe lundi en raison du jour [férié].	There will be no school on Monday because of the public holiday.
+School notice	Nous demandons aux parents de prévoir un [goûter] sain pour leurs enfants.	We ask parents to provide a healthy snack for their children.
+School notice	La sortie au musée nécessite une [autorisation] signée des parents.	The museum trip requires a permission slip signed by the parents.
+Explainer	La TVA est un impôt que l'on paie sur presque tout ce que l'on [achète].	VAT is a tax paid on almost everything you buy.
+Explainer	La Guadeloupe et la Martinique sont des départements d'[outre-mer].	Guadeloupe and Martinique are overseas departments.
+Explainer	Les abeilles jouent un rôle essentiel dans la [pollinisation] des plantes.	Bees play an essential role in pollinating plants.
+Explainer	La marée monte et descend deux fois par jour sous l'effet de l'[attraction] de la Lune.	The tide rises and falls twice a day because of the Moon's pull.
+Explainer	L'inflation mesure la [hausse] générale des prix sur une période donnée.	Inflation measures the general rise in prices over a given period.
+Explainer	En France, l'année scolaire commence début [septembre].	In France the school year starts at the beginning of September.
+Explainer	Le français est langue [officielle] dans une trentaine de pays.	French is an official language in about thirty countries.
+Explainer	Un vaccin apprend au système [immunitaire] à reconnaître un virus.	A vaccine teaches the immune system to recognise a virus.
+Explainer	Le Parlement français se compose de l'Assemblée nationale et du [Sénat].	The French Parliament is made up of the National Assembly and the Senate.
+Explainer	Le TGV relie Paris à Marseille en un peu plus de trois [heures].	The TGV links Paris and Marseille in just over three hours.
+Explainer	En Belgique et en Suisse, on dit souvent septante au lieu de [soixante]-dix.	In Belgium and Switzerland people often say septante instead of soixante-dix.
+Explainer	Au Québec, on dit souvent fin de semaine plutôt que [week-end].	In Quebec people often say fin de semaine rather than week-end.
+Explainer	La carte Vitale permet d'être [remboursé] de ses frais médicaux.	The Carte Vitale lets you be reimbursed for medical expenses.
+Opinion	Paris est devenue trop chère pour ceux qui y [travaillent].	Paris has become too expensive for the people who work there.
+Opinion	À mon avis, le problème n'est pas le manque d'argent mais le manque d'[organisation].	In my opinion, the problem isn't a lack of money but a lack of organisation.
+Opinion	Personne ne devrait avoir à choisir entre payer son loyer et se [nourrir].	Nobody should have to choose between paying their rent and feeding themselves.
+Opinion	Investir dans l'[éducation] reste le meilleur moyen de réduire les inégalités.	Investing in education remains the best way to reduce inequality.
+Opinion	Les réseaux sociaux nous ont rapprochés de ceux qui sont loin et [éloignés] de ceux qui sont près.	Social media has brought us closer to those far away and further from those nearby.
+Opinion	Inutile de construire de nouvelles [routes] si les transports en commun ne s'améliorent pas.	There's no point building new roads if public transport doesn't improve.
+Opinion	Le vélo en ville n'est pas une mode, c'est une [nécessité].	Cycling in town isn't a fad, it's a necessity.
+Travel guide	Le tramway traverse les quartiers les plus [anciens] de la ville.	The tram runs through the oldest parts of town.
+Travel guide	Du belvédère, on a une vue [imprenable] sur la vallée.	From the viewpoint there's an unspoilt view over the valley.
+Travel guide	Beaucoup de musées sont [gratuits] le premier dimanche du mois.	Many museums are free on the first Sunday of the month.
+Travel guide	Même en été, l'eau de l'Atlantique reste assez [fraîche].	Even in summer, the Atlantic water stays fairly cool.
+Travel guide	Le meilleur moment pour visiter la Provence, c'est au printemps, avant la [foule] de l'été.	The best time to visit Provence is in spring, before the summer crowds.
+Travel guide	Évitez de laisser des objets de [valeur] dans votre voiture.	Avoid leaving valuables in your car.
+Travel guide	Le sentier est [raide] et il faut compter environ trois heures.	The path is steep and takes about three hours.
+Travel guide	Goûtez la tarte flambée, une [spécialité] alsacienne.	Try tarte flambée, a speciality of Alsace.
+Terms and conditions	Le client dispose d'un délai de quatorze jours pour exercer son droit de [rétractation].	The customer has fourteen days to exercise the right of withdrawal.
+Terms and conditions	Vos données personnelles ne seront pas [communiquées] à des tiers.	Your personal data will not be passed on to third parties.
+Terms and conditions	La société se réserve le droit de [modifier] ces conditions à tout moment.	The company reserves the right to change these conditions at any time.
+Terms and conditions	La garantie ne couvre pas les dommages dus à une mauvaise [utilisation].	The warranty does not cover damage caused by misuse.
+Terms and conditions	L'annulation est [gratuite] jusqu'à 24 heures avant l'arrivée.	Cancellation is free up to 24 hours before arrival.
+Product description	Veste [imperméable] à capuche amovible.	Waterproof jacket with detachable hood.
+Product description	Réfrigérateur-congélateur à faible [consommation] d'énergie.	Fridge-freezer with low energy consumption.
+Product description	Chaussures légères et [confortables], idéales pour la marche.	Light, comfortable shoes, ideal for walking.
+Product description	Mixeur six vitesses avec [bol] en verre.	Six-speed blender with glass jug.
+Product description	S'intègre [parfaitement] dans les petits espaces.	Fits perfectly into small spaces.
+Form	Écrire en lettres [majuscules].	Write in capital letters.
+Form	Situation familiale : célibataire, marié, divorcé ou [veuf].	Marital status: single, married, divorced or widowed.
+Form	Indiquez votre date de [naissance] au format jour, mois, année.	Enter your date of birth as day, month, year.
+Form	Cochez la case [correspondante].	Tick the appropriate box.
+Form	Fait à Lyon, le 4 décembre. [Signature] :	Done at Lyon, 4 December. Signature:
+Social media post	Aujourd'hui, plage ! L'eau était [glaciale], mais ça valait le coup.	Beach today! The water was freezing, but it was worth it.
+Social media post	Quelqu'un pourrait me [conseiller] un bon garagiste à Nantes ?	Could anyone recommend a good mechanic in Nantes?
+Social media post	J'ai perdu mon chien près de la place du marché. Si vous le [voyez], contactez-moi !	I've lost my dog near the market square. If you see him, contact me!
+Social media post	Enfin [diplômée] ! Merci à tous ceux qui m'ont soutenue.	Finally graduated! Thanks to everyone who supported me.
+Social media post	Cette [époque] me manque tellement !	I miss those days so much!
+Letter	Chère mamie, j'espère que cette lettre te trouvera en bonne [santé].	Dear Grandma, I hope this letter finds you in good health.
+Letter	Ici, tout va bien, vous nous [manquez] beaucoup.	All is well here; we miss you a lot.
+Letter	Je t'écris pour te [remercier] de ton accueil pendant notre séjour.	I'm writing to thank you for having us during our stay.
+Letter	Donne-moi de tes [nouvelles] quand tu peux.	Let me know how you're doing when you can.
+Health	J'ai pris [rendez-vous] chez le médecin pour lundi.	I've made a doctor's appointment for Monday.
+Health	Buvez beaucoup d'eau et évitez de sortir aux heures les plus [chaudes].	Drink plenty of water and avoid going out during the hottest hours.
+Health	J'ai mal à la [gorge] et un peu de fièvre.	I have a sore throat and a slight fever.
+Health	La [pharmacie] de garde est indiquée sur la porte.	The duty pharmacy is listed on the door.
+Health	Bien dormir est aussi important que bien [manger].	Sleeping well is as important as eating well.
+Shopping	Je voudrais échanger ce pantalon contre la taille [au-dessus].	I'd like to exchange these trousers for the next size up.
+Shopping	Vous avez besoin d'un [sac] ? C'est dix centimes.	Do you need a bag? It's ten cents.
+Shopping	Combien [coûte] le kilo de tomates ?	How much is a kilo of tomatoes?
+Shopping	Est-ce que je peux payer en trois [fois] sans frais ?	Can I pay in three instalments at no extra cost?
+Shopping	Je [regarde] seulement, merci.	I'm just looking, thanks.
+Shopping	Vous acceptez la carte ou seulement les [espèces] ?	Do you take cards or only cash?
+Restaurant	L'[addition], s'il vous plaît !	The bill, please!
+Restaurant	Le plat du jour est un bœuf bourguignon à douze [euros].	The dish of the day is beef bourguignon at twelve euros.
+Restaurant	Une table pour quatre [personnes], s'il vous plaît.	A table for four, please.
+Restaurant	Vous avez [choisi] ?	Are you ready to order?
+Restaurant	Je vais prendre le menu à vingt euros, avec une carafe d'[eau].	I'll have the twenty-euro set menu, with a jug of water.
+Restaurant	Comment souhaitez-vous la [cuisson] de votre viande ?	How would you like your meat cooked?
+Housing	Le loyer comprend l'eau, mais l'électricité et le gaz sont en [plus].	The rent includes water, but electricity and gas are extra.
+Housing	Le propriétaire demande un mois de [caution].	The landlord is asking for one month's deposit.
+Housing	L'appartement comprend deux chambres, un séjour, une cuisine et une salle de [bains].	The flat has two bedrooms, a living room, a kitchen and a bathroom.
+Housing	Les [charges] de copropriété ne sont pas comprises dans le loyer.	The building service charges are not included in the rent.
+Housing	Une fuite chez le voisin du dessus a [taché] notre plafond.	A leak at the upstairs neighbour's has stained our ceiling.
+Banking	Pour faire un virement, il vous faut l'IBAN du [bénéficiaire].	To make a transfer, you need the recipient's IBAN.
+Banking	Votre carte a été [bloquée] pour des raisons de sécurité.	Your card has been blocked for security reasons.
+Banking	Ne communiquez jamais votre code [confidentiel] par téléphone.	Never give out your PIN over the phone.
+Banking	Votre compte est à [découvert] depuis le 3 du mois.	Your account has been overdrawn since the 3rd of the month.
+Banking	Les frais de tenue de compte seront [prélevés] chaque trimestre.	Account fees will be debited every quarter.
+Transport	Le passe Navigo est valable dans le métro, le bus, le RER et le [tramway].	The Navigo pass is valid on the metro, buses, the RER and trams.
+Transport	Sur l'autoroute, il y a des [péages] tous les cinquante kilomètres environ.	On the motorway there are tolls roughly every fifty kilometres.
+Transport	Prenez le bus 38 et descendez au troisième [arrêt].	Take the 38 bus and get off at the third stop.
+Transport	Le métro [circule] jusqu'à deux heures du matin le samedi.	The metro runs until two in the morning on Saturdays.
+Transport	Grâce à l'[application], vous pouvez suivre votre bus en temps réel.	With the app, you can track your bus in real time.
+Transport	Le train de 18 h 12 est [supprimé] en raison d'un mouvement social.	The 6:12 pm train is cancelled because of industrial action.
